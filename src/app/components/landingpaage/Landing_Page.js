@@ -31,9 +31,7 @@ const Landing_Page = () => {
             </div>
             <div className="content-block">
                 <h3>Our Subjects</h3>
-                <div className="row">
-                    <COURSE_MAIN />
-                </div>
+                <COURSE_MAIN />
             </div>
             <div className="content-block">
                 <h3>News, events and publications</h3>
