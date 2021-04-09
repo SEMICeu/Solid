@@ -1,5 +1,5 @@
 import React from 'react'
-import COURSE_MAIN from "../courses/Course_Main"
+import COURSE_MAIN from "../landingpaage/courses/Course_Main"
 import NEWS_MAIN from "../news/News_Main"
 
 import { useParams } from 'react-router-dom';
