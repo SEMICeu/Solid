@@ -1,13 +1,269 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+/*  */
+
+/* COMMON STYLES */
+
+/* BUTTONS */
+.btn {
+  border-radius: 0rem;
+  border: 1px solid #9F9F9F !important;
+}
+.btn:hover {
+  border-radius: 0rem;
+  border: 1px solid #9F9F9F !important;
+}
+.btn-light {
+  background-color: #fff;
+  color: #004494 ;
+}
+.btn-light:hover {
+  background-color: #EBEBEB;
+  color: #004494;
+}
+.btn-warning {
+  background-color: #FFD617;
+  color: #000 ;
+}
+.btn-warning:hover {
+  background-color: #FFE879;
+  color: #000;
+}
+/* SPACINGS */
+.pt-3 {
+  padding-top: 3px !important;
+}
+.pt-6 {
+  padding-top: 6px !important;
+}
+.pt-15 {
+  padding-top: 15px !important;
+}
+.pb-3 {
+  padding-bottom: 3px !important;
+}
+.pb-6 {
+  padding-bottom: 6px !important;
+}
+.pb-15 {
+  padding-bottom: 15px !important;
+}
+.pb-20 {
+  padding-bottom: 20px !important;
+}
+.pb-50 {
+  padding-bottom: 50px !important;
+}
+.pl-25 {
+  padding-left: 25px;
+}
+.pl-40 {
+  padding-left: 40px;
+}
+.pr-25 {
+  padding-right: 25px;
+}
+.mt-15 {
+  margin-top: 15px;
+}
+.mt-30 {
+  margin-top: 30px;
+}
+.mr-15 {
+  margin-right: 15px;
+}
+.mb-0 {
+  margin-right: 0px;
+}
+/* OTHER */
+.no-br {
+  border-radius:  0rem;
+}
+.no-border {
+  border-color: #fff
+}
+.no-focus:focus {
+  box-shadow: none;
+  border-color: #fff
+}
+.right-aligned {
+  float: right;
+}
+* {
+  -webkit-touch-callout: none; /* iOS Safari */
+    -webkit-user-select: none; /* Safari */
+     -khtml-user-select: none; /* Konqueror HTML */
+       -moz-user-select: none; /* Old versions of Firefox */
+        -ms-user-select: none; /* Internet Explorer/Edge */
+            user-select: none; /* Non-prefixed version, currently
+                                  supported by Chrome, Edge, Opera and Firefox */
+}
+a {
+  color: #004494;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* HEADER */
+.main-logo {
+  width: 200px;
+  margin-top: 52px;
+}
+.search-box {
+  max-width: 400px;
+  border: 1px solid #9F9F9F;
+}
+.search-box button, .search-box button:hover {
+  background-color: #EBEBEB;
+  color: #004494;
+  border-top: 1px solid #EBEBEB !important;
+  border-right: 1px solid #EBEBEB !important;
+  border-bottom: 1px solid #EBEBEB !important;
+}
+.semi-header {
+  background: #004494;
+  padding: 30px 0px
+}
+.semi-header h1 {
+  color: #fff;
+  margin: 0px;
+}
+.semi-header span {
+  color: #BFD0E4;
+}
+/* END OF HEADER */
+
+/* BANNER */
+.banner {
+  width: 100%;
+  height: 32vw;
+  background-size: cover;
+  background-position: center center;
+}
+
+/* MAIN CONTENT */
+.content {
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+h3 {
+  border-bottom: 1px solid #404040;
+}
+.content-block {
+  margin-bottom: 20px;
+}
+
+/* COURSES */
+.course-icon {
+  height: 220px;
+  background-size: cover;
+  background-position: center center;
+  cursor: pointer;
+}
+.course-icon span {
+  background: #FFD617;
+  font-size: 20px;
+  text-align: center;
+  padding: 6px 20px;
+  position: absolute;
+  right: 20px;
+  bottom: 5px;
+  cursor: pointer;
+}
+
+/* NEWS */
+.news-icon {
+  border-bottom: 1px solid #E3E3E3;
+  padding-bottom: 15px;
+  padding-top: 15px;
+}
+.news-icon h5 {
+  color: #004494;
+  max-width: 670px;
+  cursor: pointer;
+}
+.news-icon span:first-child {
+  padding-right: 15px;
+  border-right: 1px solid #404040;
+  text-transform: uppercase;
+}
+.news-icon span:nth-child(2){
+  padding-left: 15px;
+}
+
+/* FOOTER */
+footer {
+  background: #004494;
+  width: 100%;
+  padding-top: 35px;
+  padding-bottom: 35px;
+}
+footer h6, footer span {
+  color: #fff;
+  margin-bottom: 0px;
+}
+footer span {
+  font-weight: 100;
+  color: #BFD0E4;
+}
+footer a {
+  font-weight: 100;
+  color: #fff !important;
+  display: block;
+  cursor: pointer;
+}
+footer a:hover {
+  text-decoration: none;
+}
+footer small {
+  color: #BFD0E4;
+  display: block;
+  margin: 30px auto -30px auto;
+  text-align: center;
+}
+
+/* COURSES PAGE */
+.course-tile {
+  margin-bottom: 12px;
+  background: #c4c4c433;
+  padding: 15px;
+  border: 1px solid #00000033;
+}
+.course-tile .title {
+  font-size: 18px;
+  font-weight: bold;
+}
+.course-tile .discription {
+  display: block;
+  font-size: 16px;
+  font-weight: lighter;
+  margin: 15px 0px;
+}
+.course-tile .subtitle {
+  padding-left: 25px;
+}
+.course-tile .subtitle::before {
+  content: " ";
+  width: 20px;
+  height: 20px;
+  background-image: url("./assets/icons/empty-hourglass.png");
+  background-size: contain;
+  position: absolute;
+  left: 11px;
+}
+.nav-tabs {
+  background: #F5F5F5;
+}
+.nav-tabs a {
+  background: #ffffffab;
+  border-top: 1px solid #dee2e6;
+  border-right: 1px solid #dee2e6;
+}
+.tab-content {
+  padding: 15px 25px;
+  border-right: 1px solid #dee2e6;
+  border-bottom: 1px solid #dee2e6;
+  border-left: 1px solid #dee2e6;
+}
+.tab-content .title {
+  font-weight: 600;
+  font-size: 18px;
+  display: block;
+  margin-bottom: 20px;
 }
