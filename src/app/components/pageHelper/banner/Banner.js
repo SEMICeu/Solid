@@ -1,6 +1,6 @@
 import React from 'react'
 import { useParams } from 'react-router-dom';
-
+import data from '../../data/data.json';
 // let s_banner_url = '';
 
 
@@ -23,12 +23,12 @@ const Banner = ({backgroud}) => {
                     <div className="col-md-7 col-sm-12">             
                         <h1>
                             {
-                                (program_id !== undefined) ? program_id : (subject_id !== undefined) ? subject_id : uni_id
+                                (program_id !== undefined && subject_id!= undefined) ? data['uni-id']['subjects'][subject_id]['programs'][program_id].name: (subject_id !== undefined) ? data['uni-id']['subjects'][subject_id].name : uni_id
                             }
                         </h1>
                         <span>
                             {
-                                (program_id !== undefined) ? uni_id + " : " +  subject_id : (subject_id !== undefined) ? uni_id : ""
+                                (program_id !== undefined) ? uni_id + " : " +  data['uni-id']['subjects'][subject_id].name : (subject_id !== undefined) ? uni_id : ""
                             }      
                         </span>     
                     </div>

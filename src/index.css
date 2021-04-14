@@ -271,6 +271,10 @@ footer small {
 #outer {
   display: grid;
   grid-template-columns: repeat(3, 370px);
-  grid-auto-rows: 50px;
-  height:300px;
+  grid-gap:10px;
+  
+}
+#outer_course{
+  display: grid;
+  grid-template-columns: repeat(2, 460px);
 }

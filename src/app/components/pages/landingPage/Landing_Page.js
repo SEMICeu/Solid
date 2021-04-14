@@ -12,7 +12,7 @@ const Landing_Page = () => {
    const news = data['uni-id']['news'];
    //const contents = data['uni-id']['landing-page-content'];
    const courses = data['uni-id']['subjects'];
-   
+   console.log('courses',courses);
     return (
         <div className="content container">            
             <div className="content-block">

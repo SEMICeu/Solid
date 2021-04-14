@@ -9,18 +9,15 @@ class Course_Main extends React.Component{
         this.handleNavigation = this.handleNavigation.bind(this);
     }
     
-    handleNavigation = (title) =>{
-        window.location='/c/LMU%20Munich/'+title;
-     //  const history = useHistory();
-       //this.props.history.push('/c/LMU%20Munich/'+title);
-     //  navigate('/c/:uni_id/:subject_id', ['uni_id','subject_id'],  ['LMU Munich',title])
+    handleNavigation = (course_id) =>{
+        window.location='/c/LMU%20Munich/'+course_id;
     }
     render(){
        const courses = this.props.courses;
        return Object.keys(courses).map((key) => {
             return (
                 <div key={key}>
-                  <COURSE_ICON handleNavigation={this.handleNavigation.bind(this,courses[key].name)} title={courses[key].name} banner={accounting} />
+                  <COURSE_ICON handleNavigation={this.handleNavigation.bind(this,key)} title={courses[key].name} banner={accounting} />
                 </div>
             )
         });
