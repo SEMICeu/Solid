@@ -8,30 +8,29 @@ import data from '../../data/data.json';
 
 const Landing_Page = () => {
     console.log("landing", useParams())
-   
-   const news = data['uni-id']['news'];
-   //const contents = data['uni-id']['landing-page-content'];
-   const courses = data['uni-id']['subjects'];
+    const { uni_id } = useParams();
+   const news = data[uni_id]['news'];
+   const courses = data[uni_id]['subjects'];
    console.log('courses',courses);
     return (
         <div className="content container">            
             <div className="content-block">
-                <h3>{data['uni-id']['landing-page-content'][0].heading}</h3>
-                <div dangerouslySetInnerHTML={{__html:data['uni-id']['landing-page-content'][0].content}}></div>
+                <h3>{data[uni_id]['landing-page-content'][0].heading}</h3>
+                <div dangerouslySetInnerHTML={{__html:data[uni_id]['landing-page-content'][0].content}}></div>
             </div>
             
             <div className="content-block">
-                <h3>{data['uni-id']['landing-page-content'][1].heading}</h3>
-                <div dangerouslySetInnerHTML={{__html:data['uni-id']['landing-page-content'][1].content}}></div>
+                <h3>{data[uni_id]['landing-page-content'][1].heading}</h3>
+                <div dangerouslySetInnerHTML={{__html:data[uni_id]['landing-page-content'][1].content}}></div>
             </div>
             <div className="content-block">
-                 <h3>{data['uni-id']['landing-page-content'][2].heading}</h3>
-                <div dangerouslySetInnerHTML={{__html:data['uni-id']['landing-page-content'][2].content}}></div>
+                 <h3>{data[uni_id]['landing-page-content'][2].heading}</h3>
+                <div dangerouslySetInnerHTML={{__html:data[uni_id]['landing-page-content'][2].content}}></div>
             </div>
             <div className="content-block">
                 <h3>Our Subjects</h3>
                 <div id="outer">
-                <COURSE_MAIN courses={courses}/>
+                <COURSE_MAIN courses={courses} uni_id={uni_id}/>
                 </div>
             </div>
             <div className="content-block">

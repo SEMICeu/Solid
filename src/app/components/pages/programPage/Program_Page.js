@@ -8,7 +8,8 @@ const Program_Page = () => {
     const [key, setKey] = useState('home');
     const { subject_id } = useParams();
     const { program_id } = useParams();
-    const programPageDetails = data['uni-id']['subjects'][subject_id]['programs'][program_id];
+    const { uni_id } = useParams();
+    const programPageDetails = data[uni_id]['subjects'][subject_id]['programs'][program_id];
     const courseDetails = programPageDetails['WhatWillYouStudy'];
    
     return (
@@ -16,7 +17,7 @@ const Program_Page = () => {
             <div className="content-block pb-20">
                 <h3>What is {programPageDetails.name}?</h3>
                 <p>
-                    The modules on our { data['uni-id']['subjects'][subject_id].name} degree include auditing, banking, taxation and strategic financial management, so you'll gain the right skills and knowledge to kick-start your career. Recent Greenwich accounting and finance graduates have joined KPMG, Grant Thornton and Barclays Investment Bank.
+                    The modules on our { data[uni_id]['subjects'][subject_id].name} degree include auditing, banking, taxation and strategic financial management, so you'll gain the right skills and knowledge to kick-start your career. Recent Greenwich accounting and finance graduates have joined KPMG, Grant Thornton and Barclays Investment Bank.
                 </p>
                 <p>
                     The course is accredited by professional accounting bodies, including CIMA and ACCA. This means that if you successfully complete the relevant modules, you'll receive exemption from the following: 

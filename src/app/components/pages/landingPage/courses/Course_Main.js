@@ -10,7 +10,7 @@ class Course_Main extends React.Component{
     }
     
     handleNavigation = (course_id) =>{
-        window.location='/c/LMU%20Munich/'+course_id;
+        window.location='/c/'+this.props.uni_id+'/'+course_id;
     }
     render(){
        const courses = this.props.courses;

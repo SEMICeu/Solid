@@ -23,12 +23,12 @@ const Banner = ({backgroud}) => {
                     <div className="col-md-7 col-sm-12">             
                         <h1>
                             {
-                                (program_id !== undefined && subject_id!= undefined) ? data['uni-id']['subjects'][subject_id]['programs'][program_id].name: (subject_id !== undefined) ? data['uni-id']['subjects'][subject_id].name : uni_id
+                                (program_id !== undefined && subject_id !== undefined) ? data[uni_id]['subjects'][subject_id]['programs'][program_id].name: (subject_id !== undefined) ? data[uni_id]['subjects'][subject_id].name : data[uni_id].name 
                             }
                         </h1>
                         <span>
                             {
-                                (program_id !== undefined) ? uni_id + " : " +  data['uni-id']['subjects'][subject_id].name : (subject_id !== undefined) ? uni_id : ""
+                                (program_id !== undefined) ? data[uni_id].name + " : " +  data[uni_id]['subjects'][subject_id].name : (subject_id !== undefined) ? data[uni_id].name : ""
                             }      
                         </span>     
                     </div>
