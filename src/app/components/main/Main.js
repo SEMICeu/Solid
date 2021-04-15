@@ -1,9 +1,9 @@
 import React from 'react'
 import { BrowserRouter, Route, Switch } from 'react-router-dom';
-import LANDING_PAGE from '../landingpaage/Landing_Page'
-import COURSE_PAGE from '../coursespage/Course_Page'
-import PROGRAM_PAGE from "../programpage/Program_Page"
-import Banner from "../banner/Banner"
+import LANDING_PAGE from '../pages/landingPage/Landing_Page';
+import COURSE_PAGE from '../pages/coursesPage/Course_Page';
+import PROGRAM_PAGE from '../pages/programPage/Program_Page';
+import Banner from "../pageHelper/banner/Banner"
 import accounting  from "../../../assets/images/subjects/accounting.png"
 import program_banner  from "../../../assets/images/subjects/program_banner.jpg"
 import LMU_Munich_Landing from "../../../assets/images/LMU_Munich_Landing.jpg"

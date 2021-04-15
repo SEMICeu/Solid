@@ -1,6 +1,6 @@
-import Header from "./app/components/header/Header"
+import Header from "./app/components/pageHelper/header/Header"
 import Main from "./app/components/main/Main"
-import Footer from "./app/components/footer/Footer"
+import Footer from "./app/components/pageHelper/footer/Footer"
 
 function App() {
   return (

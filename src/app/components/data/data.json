@@ -1,0 +1,341 @@
+{
+  "uni-id": {
+    "name": "LMU Munich",
+    "logo": "",
+    "landing-page-content": [
+      {
+        "heading": "About LMU Munich",
+        "content": " <div className=\"content-block\"><p>content Ludwig-Maximilians-Universität München is a leading research university in Europe. Since its founding in 1472 it has been committed to the highest international standards of excellence in research and teaching.</p><p> LMU doesn't disappoint. On top of studying, there's a variety of stimulating academic opportunities on offer — and all this in the heart of the beautiful city of Munich. Immerse yourself in our diverse community, and a world of intellectual and professional opportunities will open up to you.</p></div>"
+      },
+      {
+        "heading": "Studying at LMU",
+        "content": " <p>LMU not only offers an extensive range of subjects but here you learn from world-class academics at Germany’s most renowned university. Study in the heart of Munich and gain essential practical experience as you go.</p></div>"
+      },
+      {
+        "heading": "Study, for sure! But what?",
+        "content": "<p>What does studying History involve? What do I need to know before applying for the Biology degree program? At LMU, students are able to sample degree programs before committing and taking their final school exams.</p>"
+      }
+    ],
+    "news": {
+      "news-id1": {
+        "heading": "European Green Deal: Commission presents actions to boost organic production",
+        "date": "25 March 2021",
+        "type": "PRESS RELEASE",
+        "content": "Ludwig-Maximilians-Universität München is a leading research university in Europe."
+      },
+      "news-id2": {
+        "heading": "European Green Deal: Commission presents actions to boost organic production",
+        "date": "25 March 2021",
+        "type": "PRESS RELEASE",
+        "content": "Ludwig-Maximilians-Universität München is a leading research university in Europe."
+      }
+    },
+    "subjects": {
+      "s1": {
+        "name": "Accounting",
+        "banner": "accounting",
+        "course-page-heading": "What is Accounting?",
+        "course-page-content": "Accounting is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
+
+        "programs": {
+          "p1": {
+            "name": "Accounting and Finance (Extended), BA Hons",
+            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>"
+              }
+            }
+          },
+          "p2": {
+            "name": "Accounting and Finance, BA Hons",
+            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+            "subtitle": "Full time,  Part time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
+                "Year3": "Students are required to study"
+              },
+              "Part Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "Students are required to study",
+                "Year3": "Students are required to study"
+              }
+            }
+          },
+          "p3": {
+            "name": "Accounting and Finance, BA Hons (Year 3 Direct Entry)",
+            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+            "subtitle": "Full time,  Part time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
+                "Year3": "Students are required to study"
+              },
+              "Part Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "Students are required to study",
+                "Year3": "Students are required to study"
+              }
+            }
+          },
+          "p4": {
+            "name": "Finance and Investment Banking (Extended), BSc Hons",
+            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+            "subtitle": "Full time,  Part time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
+                "Year3": "Students are required to study"
+              },
+              "Part Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "Students are required to study",
+                "Year3": "Students are required to study"
+              }
+            }
+          }
+        }
+      },
+      "s2": {
+        "name": "Art and Design",
+        "banner": "accounting",
+        "course-page-heading": "What is Art and Design?",
+        "course-page-content": "Art and Design is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
+
+        "programs": {
+          "p5": {
+            "name": "Accounting and Finance (Extended), BA Hons",
+            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+            "subtitle": "Full time,  Part time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
+                "Year3": "Students are required to study"
+              },
+              "Part Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "Students are required to study",
+                "Year3": "Students are required to study"
+              }
+            }
+          }
+        }
+      },
+      "s3": {
+        "name": "Agriculture Sciences",
+        "banner": "accounting",
+        "course-page-heading": "What is Agriculture and Science?",
+        "course-page-content": "Agriculture and Science is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
+        "programs": {
+          "p6": {
+            "name": "Accounting and Finance (Extended), BA Hons",
+            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
+                "Year3": "Students are required to study"
+              },
+              "Part Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "Students are required to study",
+                "Year3": "Students are required to study"
+              }
+            }
+          }
+        }
+      },
+      "s4": {
+        "name": "Aerospace engineering",
+        "banner": "accounting",
+        "course-page-heading": "What is Aerospace engineering?",
+        "course-page-content": "Aerospace engineering is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
+        "programs": {
+          "p6": {
+            "name": "Accounting and Finance (Extended), BA Hons",
+            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
+                "Year3": "Students are required to study"
+              },
+              "Part Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "Students are required to study",
+                "Year3": "Students are required to study"
+              }
+            }
+          }
+        }
+      },
+      "s5": {
+        "name": "Biological Sciences",
+        "banner": "accounting",
+        "course-page-heading": "What is Agriculture and Science?",
+        "course-page-content": "Agriculture and Science is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
+        "programs": {
+          "p6": {
+            "name": "Accounting and Finance (Extended), BA Hons",
+            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
+                "Year3": "Students are required to study"
+              },
+              "Part Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "Students are required to study",
+                "Year3": "Students are required to study"
+              }
+            }
+          }
+        }
+      },
+      "s6": {
+        "name": "Film and photography",
+        "banner": "accounting",
+        "course-page-heading": "What is Agriculture and Science?",
+        "course-page-content": "Agriculture and Science is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
+        "programs": {
+          "p6": {
+            "name": "Accounting and Finance (Extended), BA Hons",
+            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
+                "Year3": "Students are required to study"
+              },
+              "Part Time": {
+                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
+                "Year2": "Students are required to study",
+                "Year3": "Students are required to study"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

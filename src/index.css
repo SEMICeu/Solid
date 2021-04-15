@@ -163,7 +163,7 @@ h3 {
   padding: 6px 20px;
   position: absolute;
   right: 20px;
-  bottom: 5px;
+  top:170px;
   cursor: pointer;
 }
 
@@ -266,4 +266,15 @@ footer small {
   font-size: 18px;
   display: block;
   margin-bottom: 20px;
+}
+
+#outer {
+  display: grid;
+  grid-template-columns: repeat(3, 370px);
+  grid-gap:10px;
+  
+}
+#outer_course{
+  display: grid;
+  grid-template-columns: repeat(2, 460px);
 }
