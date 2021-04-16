@@ -8,6 +8,7 @@ const Banner = ({backgroud}) => {
     const { uni_id } = useParams();
     const { subject_id } = useParams();
     const { program_id } = useParams();
+    const { email } = useParams();
 
     var banner_style = {
         width: "100%",
@@ -23,12 +24,13 @@ const Banner = ({backgroud}) => {
                     <div className="col-md-7 col-sm-12">             
                         <h1>
                             {
-                                (program_id !== undefined && subject_id!= undefined) ? data['uni-id']['subjects'][subject_id]['programs'][program_id].name: (subject_id !== undefined) ? data['uni-id']['subjects'][subject_id].name : uni_id
+                                (program_id !== undefined && subject_id !== undefined) ? data[uni_id]['subjects'][subject_id]['programs'][program_id].name: (subject_id !== undefined) ? data[uni_id]['subjects'][subject_id].name : (uni_id !== undefined) ?  data[uni_id].name :""
                             }
                         </h1>
+                        <h1>{email !== undefined ? 'Selected University Programs':''}</h1>
                         <span>
                             {
-                                (program_id !== undefined) ? uni_id + " : " +  data['uni-id']['subjects'][subject_id].name : (subject_id !== undefined) ? uni_id : ""
+                                (program_id !== undefined) ? data[uni_id].name + " : " +  data[uni_id]['subjects'][subject_id].name : (subject_id !== undefined) ? data[uni_id].name : ""
                             }      
                         </span>     
                     </div>

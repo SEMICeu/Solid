@@ -6,7 +6,7 @@ import COURSE_MAIN from "./Course_Main";
 const Course_Page = () => {
   const { uni_id } = useParams();
   const { subject_id } = useParams();
-  const pageDetails = data["uni-id"]["subjects"][subject_id];
+  const pageDetails = data[uni_id]["subjects"][subject_id];
   //const courses =  data['uni-id']['subjects'][subject_id]['programs'];
   console.log("courses ", pageDetails["programs"]);
   console.log("subject_id", subject_id);
@@ -28,7 +28,7 @@ const Course_Page = () => {
       </p>
       <h3>Our Programs</h3>
       <div id="outer_course">
-        <COURSE_MAIN courses={pageDetails["programs"]} subject_id={subject_id} />
+        <COURSE_MAIN courses={pageDetails["programs"]} subject_id={subject_id} uni_id={uni_id}/>
       </div>
     </div>
   );

@@ -5,11 +5,12 @@ class Course_Main extends React.Component{
    constructor(props){
         super(props);
         this.handleNavigation = this.handleNavigation.bind(this);
-        console.log('crs ',this.props.courses);
     }
     
     handleNavigation = (course_id) =>{
-        window.location='/p/LMU%20Munich/'+this.props.subject_id+'/'+course_id;
+        window.location='/p/'+this.props.uni_id+'/'+this.props.subject_id+'/'+course_id;
+        //asyncstorage : get loginId 
+        //insert To database
     }
     render(){
        const courses = this.props.courses;
