@@ -53,7 +53,7 @@ const Program_Page = () => {
                         
                         {Object.keys(courseDetails[key]).map((year)=>{
                             return (
-                                <div>
+                                <div key={year}>
                                      <span className="title mt-30">{year}</span>
                                      <div dangerouslySetInnerHTML={{__html:courseDetails[key][year]}}></div>
                                  </div>
