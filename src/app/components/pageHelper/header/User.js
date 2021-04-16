@@ -19,22 +19,17 @@ const User = () => {
     const [profile, setProfile] = useState({"first_name": null});
 
     // useEffect(() =>{
-        console.log("1")
-        console.log("2")
         // After redirect, the current URL contains login information.
         handleIncomingRedirect({
             restorePreviousSession: true,
         }).then((info) => {
-            console.log("3")
             if(info === undefined) return;
             setWebId(info.webId);
             setResource(webId);
         }).then(()=>{
-            console.log("4", profile.first_name)
             if(profile.first_name == null){
                 getSolidDataset("https://semic-absi.inrupt.net/profile/card")
                 .then((response)=>{
-                    console.log("5", webId)
                     if(webId === undefined) return;
                     let user = getThing(response, webId); 
                     setProfile(
