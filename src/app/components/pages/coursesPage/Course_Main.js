@@ -9,6 +9,8 @@ class Course_Main extends React.Component{
     
     handleNavigation = (course_id) =>{
         window.location='/p/'+this.props.uni_id+'/'+this.props.subject_id+'/'+course_id;
+        //asyncstorage : get loginId 
+        //insert To database
     }
     render(){
        const courses = this.props.courses;

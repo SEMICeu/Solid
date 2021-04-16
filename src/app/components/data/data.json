@@ -178,6 +178,7 @@
                 "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
                 "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
                 "Year3": "Students are required to study"
+                
               },
               "Part Time": {
                 "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",

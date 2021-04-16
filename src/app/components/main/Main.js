@@ -7,7 +7,7 @@ import Banner from "../pageHelper/banner/Banner"
 import accounting  from "../../../assets/images/subjects/accounting.png"
 import program_banner  from "../../../assets/images/subjects/program_banner.jpg"
 import LMU_Munich_Landing from "../../../assets/images/LMU_Munich_Landing.jpg"
-
+import APPLIEDCOURSEDETAIL_PAGE from '../pages/appliedCourseDetailPage/AppliedCourseDetail_Page';
 
 const Main = () => {  
     return (
@@ -26,9 +26,14 @@ const Main = () => {
                         <Banner backgroud={program_banner} />
                         <PROGRAM_PAGE />
                     </Route>
+                    <Route path="/course_detail/:email">
+                        <Banner backgroud={accounting} />
+                        <APPLIEDCOURSEDETAIL_PAGE/>
+                    </Route>
                     <Route path="">
                         <Banner backgroud={LMU_Munich_Landing} />
                     </Route>
+                   
                 </Switch>
             </BrowserRouter>
         </>

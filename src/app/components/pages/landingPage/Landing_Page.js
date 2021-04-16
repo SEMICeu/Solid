@@ -7,10 +7,13 @@ import data from '../../data/data.json';
 
 
 const Landing_Page = () => {
-    console.log("landing", useParams())
-    const { uni_id } = useParams();
+   console.log("landing", useParams())
+   const { uni_id } = useParams();
    const news = data[uni_id]['news'];
    const courses = data[uni_id]['subjects'];
+   //local Storage: store loginId
+   localStorage.setItem('email','1234567@gmail.com');
+   localStorage.setItem('podUrl','https://dummyurl.com');
    console.log('courses',courses);
     return (
         <div className="content container">            
