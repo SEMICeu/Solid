@@ -99,6 +99,9 @@
 a {
   color: #004494;
 }
+.display-inline {
+  display: inline-block !important;
+}
 
 /* HEADER */
 .main-logo {
@@ -268,7 +271,7 @@ footer small {
   margin-bottom: 20px;
 }
 
-#outer {
+/* #outer {
   display: grid;
   grid-template-columns: repeat(3, 370px);
   grid-gap:10px;
@@ -277,4 +280,4 @@ footer small {
 #outer_course{
   display: grid;
   grid-template-columns: repeat(2, 460px);
-}
+} */
