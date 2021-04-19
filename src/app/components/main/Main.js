@@ -8,7 +8,7 @@ import accounting  from "../../../assets/images/subjects/accounting.png"
 import program_banner  from "../../../assets/images/subjects/program_banner.jpg"
 import LMU_Munich_Landing from "../../../assets/images/LMU_Munich_Landing.jpg"
 import APPLIEDCOURSEDETAIL_PAGE from '../pages/appliedCourseDetailPage/AppliedCourseDetail_Page';
-
+import SHAREFILE_PAGE from '../pages/shareFilesPage/ShareFiles_Page';
 const Main = () => {  
     return (
         <>
@@ -30,6 +30,11 @@ const Main = () => {
                         <Banner backgroud={accounting} />
                         <APPLIEDCOURSEDETAIL_PAGE/>
                     </Route>
+                    <Route path="/shared_details">
+                       
+                        <SHAREFILE_PAGE/>
+                    </Route>
+                    
                     <Route path="">
                         <Banner backgroud={LMU_Munich_Landing} />
                     </Route>
