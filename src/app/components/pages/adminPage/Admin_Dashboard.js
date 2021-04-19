@@ -40,7 +40,7 @@ const Admin_Dashboard = () => {
             </div>
             <div className="container">
                 <br /><br /><br /><br />
-                <h2>Welcome {user.username}</h2>
+                <h2>Welcome {user.name}</h2>
                 <h5>Dashboard for {user.university_name}</h5>
                 <br /><br /><br /><br />
             </div>

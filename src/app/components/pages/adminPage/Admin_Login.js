@@ -1,9 +1,11 @@
 import React, { useState } from "react";
 import Connection from "../../../services/Connection"
+import Spinner from "../../pageHelper/Spinner/Spinner"
 
 const Admin_Login = ({ setToken }) => {
     const [loginData, setloginData] = useState({ username: '', password: '' });
     const [bInvalidPassword, setBInvalidPassword] = useState(false);
+    const [bLoading, setLoading] = useState(false);
 
     let handleInputChange = (evnt) => {
         const target = evnt.target;
@@ -21,12 +23,15 @@ const Admin_Login = ({ setToken }) => {
             });
     }
 
-    let validate_login = async (event) => {
+    let validate_login =  (event) => {
         event.preventDefault();
-        let con = new Connection();
-        let token = await con.validateUniLogin(loginData.username, loginData.password)
-        if (token != null) setToken(token)
-        else setBInvalidPassword(true)
+        setLoading(true);
+        setTimeout(async function(){ 
+            let con = new Connection();
+            let token = await con.validateUniLogin(loginData.username, loginData.password)
+            if (token != null) setToken(token)
+            else setBInvalidPassword(true)            
+         }, 3000);
     }
 
     return (
@@ -48,6 +53,9 @@ const Admin_Login = ({ setToken }) => {
                 <p>If you find any difficulities on loging-in, please feel free to contact us on support@pwc.com</p>
             </div>
             <div className="wrapper mb-30">
+                {(bLoading) 
+                ?  <Spinner />
+                :
                 <div id="formContent">
 
                     {
@@ -75,6 +83,8 @@ const Admin_Login = ({ setToken }) => {
                     </form>
 
                 </div>
+                
+            }
             </div>
         </>
     )
