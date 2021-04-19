@@ -67,11 +67,17 @@
 .mt-30 {
   margin-top: 30px;
 }
+.mt-80 {
+  margin-top: 80px;
+}
 .mr-15 {
   margin-right: 15px;
 }
 .mb-0 {
-  margin-right: 0px;
+  margin-bottom: 0px;
+}
+.mb-30 {
+  margin-bottom: 30px;
 }
 /* OTHER */
 .no-br {
@@ -101,6 +107,18 @@ a {
 }
 .display-inline {
   display: inline-block !important;
+}
+.display-block {
+  display: block !important;
+}
+.error {
+  color: red;
+  font-weight: 600;
+}
+.text-center {
+  text-align: center !important;
+  display: block;
+  margin: 5px auto;
 }
 
 /* HEADER */
@@ -283,3 +301,30 @@ footer small {
   display: grid;
   grid-template-columns: repeat(2, 460px);
 } */
+
+/* LOGIN PAGE */
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  flex-direction: column; 
+  justify-content: center;
+  width: 100%;
+  min-height: 100%;
+  padding: 20px;
+}
+
+#formContent {
+  -webkit-border-radius: 10px 10px 10px 10px;
+  border-radius: 10px 10px 10px 10px;
+  border: 1px solid #00000033;
+  background: #fff;
+  padding: 30px;
+  width: 90%;
+  max-width: 450px;
+  position: relative;
+  -webkit-box-shadow: 0 30px 60px 0 rgba(0, 0, 0, 0.116);
+  box-shadow: 0 30px 60px 0 rgba(0,0,0,0.116);
+}
+
+
