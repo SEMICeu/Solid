@@ -1,0 +1,11 @@
+{
+    "logins": [
+        {
+            "id": "8acc6f88-70ad-47ec-a57f-542b2af08e68",
+            "university_id": "u1",
+            "university_name": "LMU Munich",
+            "username": "lmu-munich",
+            "password": "pass123"
+        }
+    ]
+}
