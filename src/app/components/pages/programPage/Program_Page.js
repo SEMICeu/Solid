@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Tabs, Tab } from "react-bootstrap";
 import { useParams } from "react-router-dom";
-import data from "../../data/data.json";
+import Connection from '../../../services/Connection';
 import axios from "axios";
 
 const endpoint ="https://jsonbox.io/box_11883395d84364d8f1c5";
@@ -11,6 +11,10 @@ const Program_Page = () => {
   const { subject_id } = useParams();
   const { program_id } = useParams();
   const { uni_id } = useParams();
+  
+  var con = new Connection();
+  var data = con.getData();
+
   const programPageDetails =
     data[uni_id]["subjects"][subject_id]["programs"][program_id];
   const courseDetails = programPageDetails["WhatWillYouStudy"];

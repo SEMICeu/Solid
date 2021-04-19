@@ -1,6 +1,5 @@
 import React, { useState } from 'react'
 import { useParams } from 'react-router-dom';
-import data from '../../data/data.json';
 //import {useEasybase} from 'easybase-react';
 import {useEffect} from 'react';
 import axios from 'axios';

@@ -1,11 +1,15 @@
 import React from "react";
 import { useParams } from "react-router-dom";
-import data from "../../data/data.json";
 import COURSE_MAIN from "./Course_Main";
+import Connection from '../../../services/Connection';
 
 const Course_Page = () => {
   const { uni_id } = useParams();
   const { subject_id } = useParams();
+  
+  var con = new Connection();
+  var data = con.getData();
+
   const pageDetails = data[uni_id]["subjects"][subject_id];
   //const courses =  data['uni-id']['subjects'][subject_id]['programs'];
   console.log("courses ", pageDetails["programs"]);

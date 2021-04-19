@@ -1,6 +1,6 @@
 import React from 'react'
 import { useParams } from 'react-router-dom';
-import data from '../../data/data.json';
+import Connection from '../../../services/Connection';
 // let s_banner_url = '';
 
 
@@ -9,11 +9,13 @@ const Banner = ({backgroud}) => {
     const { subject_id } = useParams();
     const { program_id } = useParams();
     const { email } = useParams();
-
     var banner_style = {
         width: "100%",
         backgroundImage: "url(" + backgroud + ")"
     };
+    
+    var con = new Connection();
+    var data = con.getData();
     
     
     return (
