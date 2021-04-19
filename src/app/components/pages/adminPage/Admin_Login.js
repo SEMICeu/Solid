@@ -30,7 +30,8 @@ const Admin_Login = ({ setToken }) => {
             let con = new Connection();
             let token = await con.validateUniLogin(loginData.username, loginData.password)
             if (token != null) setToken(token)
-            else setBInvalidPassword(true)            
+            else setBInvalidPassword(true)   
+            setLoading(false);         
          }, 3000);
     }
 
