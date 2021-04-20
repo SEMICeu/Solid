@@ -14,9 +14,6 @@ const Header = () => {
                     </div>
                     <div className="col-md-4 col-sm-12 pt-15 pb-15">
                         <div className="row right-aligned">
-                            <User />
-                        </div>
-                        <div className="row right-aligned">
                             <Search />
                         </div>
                     </div>
