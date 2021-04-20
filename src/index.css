@@ -27,6 +27,10 @@
   background-color: #FFE879;
   color: #000;
 }
+.btn-defaut {
+  background-color: #004494;
+  color: #EBEBEB;
+}
 /* SPACINGS */
 .pt-3 {
   padding-top: 3px !important;

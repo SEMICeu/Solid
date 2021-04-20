@@ -40,13 +40,15 @@ function EnterPodUrlModal(props) {
     >
       <Modal.Header>
         <Modal.Title id="contained-modal-Enter-user-pod-url">
-          Please Enter your pod url
+          Apply now
         </Modal.Title>
       </Modal.Header>
       <Modal.Body>
+        <p>If you are a UK or EU student and want to study full-time then you apply through the Universities and Colleges Admission Service (UCAS).</p>
+        <p>Pease enter your inrupt POD URL in following form. If you are not registered with inrupt yet, please click here. </p>
         <InputGroup>
           <FormControl
-            placeholder="pod url"
+            placeholder="please enter your POD URL eg: https://pwc-solid.inrupt.net/"
             aria-label="pod url"
             value={inputPodUrl}
             onChange={(e) => setinputPodUrl(e.target.value)}
@@ -55,9 +57,9 @@ function EnterPodUrlModal(props) {
         </InputGroup>
       </Modal.Body>
       <Modal.Footer>
-        <Button onClick={onSubmit}>Submit</Button>
-        <Button className="btn-danger" onClick={props.onHide}>
-          Cancel
+        <Button onClick={onSubmit} className="btn-defaut">Login to your POD now</Button>
+        <Button className="btn-warning" onClick={props.onHide}>
+          Close
         </Button>
       </Modal.Footer>
     </Modal>
