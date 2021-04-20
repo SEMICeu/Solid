@@ -11,6 +11,11 @@ import {
 
   import { FOAF, VCARD } from "@inrupt/vocab-common-rdf";
 
+  function handleNavigation (inputPodUrl) {
+    let tempUrl = inputPodUrl.substring(8);
+    window.location='/s/'+tempUrl;
+  }
+  
 const User = () => {
 
     const [webId, setWebId] = useState(getDefaultSession().info.webId);
@@ -20,7 +25,8 @@ const User = () => {
 
     // useEffect(() =>{
         // After redirect, the current URL contains login information.
-        handleIncomingRedirect({
+     /*   handleIncomingRedirect({
+           
             restorePreviousSession: true,
         }).then((info) => {
             if(info === undefined) return;
@@ -28,7 +34,7 @@ const User = () => {
             setResource(webId);
         }).then(()=>{
             if(profile.first_name == null){
-                getSolidDataset("https://semic-absi.inrupt.net/profile/card")
+                getSolidDataset(webId)
                 .then((response)=>{
                     if(webId === undefined) return;
                     let user = getThing(response, webId); 
@@ -38,15 +44,21 @@ const User = () => {
                         }
                     )     
                     console.log("profile", profile)                 
-                });  
+                })
+                .catch((ex) => {
+                    console.log("Error ", ex);
+                  }); 
             }
         })
+        .catch((ex) => {
+            console.log("Error ", ex);
+          });*/
     // },[])
 
   
     
-    console.log(session)
-
+    //console.log('user',session);
+    
 
     return (
         <>
@@ -56,7 +68,7 @@ const User = () => {
                     ?
                     <>
                     <LoginButton 
-                        oidcIssuer="https://semic-absi.inrupt.net/"
+                        oidcIssuer="https://nasi.inrupt.net/"
                         redirectUrl={window.location.href}
                         onError={console.log}>
                             <button type="button" className="btn btn-light pt-3 pr-25 pb-3 pl-25 mr-15">Login</button>

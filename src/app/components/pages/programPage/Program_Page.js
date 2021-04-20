@@ -3,9 +3,66 @@ import { Tabs, Tab } from "react-bootstrap";
 import { useParams } from "react-router-dom";
 import Connection from '../../../services/Connection';
 import axios from "axios";
+import { Modal, Button, InputGroup, FormControl } from "react-bootstrap";
+import {Session} from "@inrupt/solid-client-authn-browser";
 
-const endpoint ="https://jsonbox.io/box_11883395d84364d8f1c5";
+const session = new Session();
 
+function isValidURL(string) {
+  var res = string.match(
+    /(http(s)?:\/\/.)?(www\.)?[-a-zA-Z0-9@:%._\+~#=]{2,256}\.[a-z]{2,6}\b([-a-zA-Z0-9@:%_\+.~#?&//=]*)/g
+  );
+  return res !== null;
+}
+
+
+async function login(url) {
+  if (!session.info.isLoggedIn) {
+    await session.login({
+      oidcIssuer: url,
+      redirectUrl: "http://localhost:3000/shared_details",
+    });
+  }
+}
+function EnterPodUrlModal(props) {
+  const [inputPodUrl, setinputPodUrl] = useState("");
+  const onSubmit = () => {
+    console.log("inputPodUrl ", inputPodUrl);
+    props.onSubmitUrl(inputPodUrl);
+  //  setinputPodUrl("");
+  };
+  return (
+    <Modal
+      {...props}
+      size="lg"
+      aria-labelledby="contained-modal-Enter-user-pod-url"
+      centered
+    >
+      <Modal.Header>
+        <Modal.Title id="contained-modal-Enter-user-pod-url">
+          Please Enter your pod url
+        </Modal.Title>
+      </Modal.Header>
+      <Modal.Body>
+        <InputGroup>
+          <FormControl
+            placeholder="pod url"
+            aria-label="pod url"
+            value={inputPodUrl}
+            onChange={(e) => setinputPodUrl(e.target.value)}
+            type="text"
+          />
+        </InputGroup>
+      </Modal.Body>
+      <Modal.Footer>
+        <Button onClick={onSubmit}>Submit</Button>
+        <Button className="btn-danger" onClick={props.onHide}>
+          Cancel
+        </Button>
+      </Modal.Footer>
+    </Modal>
+  );
+}
 const Program_Page = () => {
   const [key, setKey] = useState("home");
   const { subject_id } = useParams();
@@ -19,23 +76,9 @@ const Program_Page = () => {
     data[uni_id]["subjects"][subject_id]["programs"][program_id];
   const courseDetails = programPageDetails["WhatWillYouStudy"];
   
-  const email_id = localStorage.getItem("email");
-  const pod_url = localStorage.getItem("podUrl");
+  const [modalShow, setModalShow] = React.useState(false);
 
-  const saveData = async() =>{
-    const body = {
-      emailId:email_id,
-      podUrl:pod_url,
-      subjectId:data[uni_id]['subjects'][subject_id].name,
-      programId:data[uni_id]['subjects'][subject_id]['programs'][program_id].name
-  }
-  const {status} = await axios.post(endpoint+ "/"+email_id,body);
-    if(status===200){
-      console.log('Succesfully saved');
-      ///course_detail/:email
-      window.location='/course_detail/'+email_id;
-    }
-  }
+
   return (
     <div className="content container">
       <div className="content-block pb-20">
@@ -68,7 +111,7 @@ const Program_Page = () => {
         <button
           type="button"
           className="btn btn-warning pt-3 pr-25 pb-3 pl-25 right-aligned"
-          onClick={() => { saveData(); }}
+          onClick={() => {setModalShow(true);}}
         >
           Apply Now
         </button>
@@ -92,11 +135,21 @@ const Program_Page = () => {
         <button
           type="button"
           className="btn btn-warning pt-3 pr-25 pb-3 pl-25 right-aligned"
-          onClick={() => { saveData(); }}
+          onClick={() => { setModalShow(true); }}
         >
           Apply Now
         </button>
       </div>
+      <EnterPodUrlModal
+        show={modalShow}
+        onSubmitUrl={(myPodUrl) => {
+          if (isValidURL(myPodUrl)) {
+            login(myPodUrl);
+          }
+          setModalShow(false);
+        }}
+        onHide={() => setModalShow(false)}
+      />
       <div className="content-block pb-20">
         <h3>What you will study</h3>
         <Tabs
