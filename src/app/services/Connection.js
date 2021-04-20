@@ -12,7 +12,7 @@ export default class Connection {
         let user = {};
         for(let key in login_data.logins){
             let login = login_data.logins[key]
-            if(login.id == user_id){
+            if(login.id === user_id){
                 user = login;
                 break;
             }
@@ -26,7 +26,7 @@ export default class Connection {
         let user = {};
         for(let key in login_data.logins){
             let login = login_data.logins[key]
-            if(login.id == user_id){
+            if(login.id === user_id){
                 user = login;
                 break;
             }
@@ -40,7 +40,7 @@ export default class Connection {
         let user = {};
         for(let key in login_data.logins){
             let login = login_data.logins[key]
-            if(login.username == username && login.password == password){
+            if(login.username === username && login.password === password){
                 login.token = this.GUID(); //TODO
                 user = login;
                 break;
@@ -54,7 +54,7 @@ export default class Connection {
 
     GUID() {
         return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function(c) {
-          var r = Math.random() * 16 | 0, v = c == 'x' ? r : (r & 0x3 | 0x8);
+          var r = Math.random() * 16 | 0, v = c === 'x' ? r : (r & 0x3 | 0x8);
           return v.toString(16);
         });
     }

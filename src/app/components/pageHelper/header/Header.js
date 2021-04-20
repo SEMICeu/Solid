@@ -1,5 +1,4 @@
 import logo_en from "../../../../assets/images/logo_en.png"
-import User from "./User"
 import Search from "./Search"
 
 const Header = () => {
