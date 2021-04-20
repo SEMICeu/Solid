@@ -108,7 +108,7 @@ const ShareFiles_Page = () => {
     return (
       <tr>
         <td> {name} </td>
-        <td> <Button onClick={() => { shareFile(url); }}>Open</Button></td>
+        <td> <Button onClick={() => { shareFile(url); }}>Open & Share</Button></td>
       </tr>
     );
   });
@@ -145,15 +145,13 @@ const ShareFiles_Page = () => {
       <Table striped bordered hover>
         <thead>
           <tr>
-            <th></th>
             <th>File Name</th>
+            <th></th>
           </tr>
         </thead>
         <tbody>{privateUrl}</tbody>
       </Table>
-      <div class="right-aligned btn-submit">
-        <Button>Done</Button>
-      </div>
+      
       <OpenFileModal
         url= {url}
         show={modalShow}
