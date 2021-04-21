@@ -78,9 +78,12 @@ const Program_Page = () => {
   var con = new Connection();
   var data = con.getData();
 
-  const programPageDetails = data[uni_id]["subjects"][subject_id]["programs"][program_id];
-  
-  if (programPageDetails === undefined) return (<NOT_FOUND />)
+  if (!data[uni_id] ||
+    !data[uni_id]["subjects"][subject_id] || 
+    !data[uni_id]["subjects"][subject_id]["programs"][program_id] ) 
+      return (<NOT_FOUND />)
+
+  const programPageDetails = data[uni_id]["subjects"][subject_id]["programs"][program_id];  
   const courseDetails = programPageDetails["WhatWillYouStudy"];
 
   return (
