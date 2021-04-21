@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 import Turtle_Formatter from "../../../services/Turtle_Formatter";
 import { SessionProvider, useSession } from "@inrupt/solid-ui-react";
 import { useHistory } from "react-router-dom";
+import Spinner from "../../pageHelper/Spinner/Spinner"
 import {
   Button,
   Table,
@@ -49,6 +50,8 @@ const ShareFiles_Page = (props) => {
   const [selectAllcheck,setSelectAllcheck] = useState();
   const [successModalShow,setSuccessModalShow]=useState();
   const [podUrl,setpodUrl]=useState();
+  const [is_loading, setLoading] = useState(true);
+  const [is_loading_modal, setLoadingModal] = useState(true);
   const endpoint = "https://jsonbox.io/box_e99491b289197c9b0829";
   
 
@@ -219,21 +222,14 @@ const ShareFiles_Page = (props) => {
         </div>
       );
     });
+    
   };
   function OpenFileModal(props) {
     const onSubmit = () => {
        props.onSubmit();
       //  setinputPodUrl("");
     };
-    if (props.url !== undefined) {
-      //getData form solid
-      try {
-       // console.log("modified_doc in popup", typeof doc);
-        // let name = props.url.substring(url.lastIndexOf("/") + 1);
-      } catch (e) {
-        console.log("e", e);
-      }
-    }
+   // setLoadingModal(true);
   //  setCheckBoxObj();
     return (
       <Modal
@@ -268,9 +264,15 @@ const ShareFiles_Page = (props) => {
           </Table>
         </Modal.Body>
         <Modal.Footer>
-          <Button onClick={onSubmit}>Submit</Button>
-          <Button className="btn-danger" onClick={props.onHide}>
-            Cancel
+        <Button onClick={onSubmit} className="btn-defaut">Submit Application</Button>
+          {/*
+            (!is_loading_modal) ?
+              <Button onClick={onSubmit} className="btn-defaut">Submit Application</Button>
+            :
+            ""
+          */}
+          <Button className="btn-warning" onClick={props.onHide}>
+            Close
           </Button>
         </Modal.Footer>
       </Modal>
@@ -382,67 +384,77 @@ const ShareFiles_Page = (props) => {
       for (let id in urls) {
         setPrivateFileList((urlList) => [...urlList, urls[id].internal_url]);
       }
+      setLoading(false);
     })();
   }, [session, session.info.isLoggedIn]);
 
   return (
-    <div className="content container">
-      <h3> Please Select Files to Share with this university </h3>
+    <>
+      {
+        (is_loading) ?
+          <Spinner />
+          :
+          <div className="content container">
+            <h3> Please Select Files to Share with this university </h3>
 
-      <Table striped bordered hover>
-        <thead>
-          <tr>
-            <th>File Name</th>
-            <th></th>
-          </tr>
-        </thead>
-        <tbody>{privateUrl}</tbody>
-      </Table>
+            <Table striped bordered hover>
+              <thead>
+                <tr>
+                  <th>File Name</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody>{privateUrl}</tbody>
+            </Table>
 
-      <OpenFileModal
-        url={url}
-        show={modalShow}
-        onSubmit={async() => {
-      //const [podUrl,setpodUrl]=useState();
-          localStorage.setItem('podUrl',  podUrl);
-          let subject = localStorage.getItem('subject');
-          let program = localStorage.getItem('program');
-          let sharedFileDetails = doc;
-          //insert to db
-          console.log('program ',program);
-          console.log('subject ',subject);
-          const encodedUrl = encodeURI(podUrl);
-          console.log('sharedFileDetails ',JSON.stringify(sharedFileDetails));
-          console.log('ene',encodedUrl);
-          axios.post(endpoint+"/shared/"+encodedUrl, { 
-            'program':program,
-            "subject":subject,
-            "sharedFileDetails":JSON.stringify(sharedFileDetails),
-            "podUrl":podUrl,
-            "sharedFile":url.substring(url.lastIndexOf("/") + 1)
-           })
-          .then(res => {
-            console.log(res);
-            console.log(res.data);
-            if(res.status==200){
-              console.log('success');
-              setModalShow(false);
-              setSuccessModalShow(true);
-            }else{
-              console.log('error while inserting db');
-            }
-          })
-          
-        }}
-        onHide={() => setModalShow(false)}
-      />
-      <SuccessModal
-      show={successModalShow}
-      onHide={()=>{
-        history.push('/course_detail/'+podUrl);
-        setSuccessModalShow(false);}}
-      />
-    </div>
+            <OpenFileModal
+              url={url}
+              show={modalShow}
+              onSubmit={async() => {
+                
+                
+                    localStorage.setItem('podUrl',  podUrl);
+                    let subject = localStorage.getItem('subject');
+                    let program = localStorage.getItem('program');
+                    let sharedFileDetails = doc;
+                    //insert to db
+                    console.log('program ',program);
+                    console.log('subject ',subject);
+                    const encodedUrl = encodeURI(podUrl);
+                    console.log('sharedFileDetails ',JSON.stringify(sharedFileDetails));
+                    console.log('ene',encodedUrl);
+                    axios.post(endpoint+"/shared/"+encodedUrl, { 
+                      'program':program,
+                      "subject":subject,
+                      "sharedFileDetails":JSON.stringify(sharedFileDetails),
+                      "podUrl":podUrl,
+                      "sharedFile":url.substring(url.lastIndexOf("/") + 1)
+                     })
+                    .then(res => {
+                      console.log(res);
+                      console.log(res.data);
+                      if(res.status==200){
+                        console.log('success');
+                        setModalShow(false);
+                        setSuccessModalShow(true);
+                      }else{
+                        console.log('error while inserting db');
+                      }
+                    })
+                    
+                  }}
+              onHide={() => {setModalShow(false); setLoadingModal(true);} }
+            />
+             <SuccessModal
+              show={successModalShow}
+              onHide={()=>{
+                history.push('/course_detail/'+podUrl);
+                setSuccessModalShow(false);}}
+              />
+          </div>
+
+      }
+    </>
   );
 };
 export default ShareFiles_Page;
