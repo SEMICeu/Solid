@@ -46,7 +46,7 @@ function EnterPodUrlModal(props) {
       </Modal.Header>
       <Modal.Body>
         <p>If you are a UK or EU student and want to study full-time then you apply through the Universities and Colleges Admission Service (UCAS).</p>
-        <p>Pease enter your inrupt POD URL to login to your inrupt account. If you are not registered with inrupt yet, please click here. </p>
+        <p>Pease enter your inrupt POD URL to login to your inrupt account. If you are not registered with inrupt yet, please <a href="https://inrupt.net/register" target="_blank">click here</a>. </p>
         <InputGroup>
           <FormControl
             placeholder="please enter your POD URL eg: https://pwc-solid.inrupt.net/"

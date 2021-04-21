@@ -42,10 +42,10 @@ const ShareFiles_Page = (props) => {
   const renderPage = (modified_doc) =>{
      return Object.keys(modified_doc).map((key) => {
       return (<div key={key}>
-        <h3>{modified_doc[key].name}</h3>
+        <h4>Section: {modified_doc[key].name}</h4>
         
         {modified_doc[key].tree!==undefined && Object.keys(modified_doc[key].tree).map((tree_key)=>{
-          return (<tr key={tree_key}><h4>{tree_key}</h4>
+          return (<tr key={tree_key}><h6>{tree_key}</h6>
              {Object.keys(modified_doc[key].tree[tree_key]).map((tree_tree_key)=>{
               return (
               <tr key={modified_doc[key].tree[tree_key]}>
@@ -110,10 +110,11 @@ const ShareFiles_Page = (props) => {
       >
         <Modal.Header>
           <Modal.Title id="contained-modal-Enter-user-pod-url">
-          File Name :{props.url.substring(url.lastIndexOf("/") + 1)}
+          File Name: {props.url.substring(url.lastIndexOf("/") + 1)}
           </Modal.Title>
         </Modal.Header>
         <Modal.Body>
+          <p>Please select the data field which you want to share with the University/College.</p>
         <Table  borderless >
         <thead>
           <tr>
@@ -125,9 +126,9 @@ const ShareFiles_Page = (props) => {
          
         </Modal.Body>
         <Modal.Footer>
-          <Button onClick={onSubmit}>Submit</Button>
-          <Button className="btn-danger" onClick={props.onHide}>
-            Cancel
+          <Button onClick={onSubmit} className="btn-defaut">Submit Application</Button>
+          <Button className="btn-warning" onClick={props.onHide}>
+            Close
           </Button>
         </Modal.Footer>
       </Modal>
