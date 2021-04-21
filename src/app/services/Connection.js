@@ -1,3 +1,14 @@
+/**************************************************************************
+ * @author PwC IT Services
+ * @Description : Mock Connection for SOLID Project
+ * ========================================================================
+ * @History
+ * ------------------------------------------------------------------------
+ * VERSION    AUTHOR                   DATE        DETAIL
+     1.0   Rajind Pamoda            04/20/2021   Initial implementation
+ **************************************************************************/
+
+
 import data from "../../assets/data/data.json"
 import login_data from "../../assets/data/login_data.json"
 

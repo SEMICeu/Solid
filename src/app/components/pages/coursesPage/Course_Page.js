@@ -2,6 +2,7 @@ import React from "react";
 import { useParams } from "react-router-dom";
 import COURSE_MAIN from "./Course_Main";
 import Connection from '../../../services/Connection';
+import NOT_FOUND from "../../pageHelper/notfound/NOT_FOUND"
 
 const Course_Page = () => {
   const { uni_id } = useParams();
@@ -9,6 +10,10 @@ const Course_Page = () => {
   
   var con = new Connection();
   var data = con.getData();
+
+  if (!data[uni_id] ||
+    !data[uni_id]["subjects"][subject_id]) 
+      return (<NOT_FOUND />)
 
   const pageDetails = data[uni_id]["subjects"][subject_id];
   //const courses =  data['uni-id']['subjects'][subject_id]['programs'];

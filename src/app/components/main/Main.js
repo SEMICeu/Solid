@@ -10,6 +10,7 @@ import LMU_Munich_Landing from "../../../assets/images/LMU_Munich_Landing.jpg"
 import APPLIEDCOURSEDETAIL_PAGE from '../pages/appliedCourseDetailPage/AppliedCourseDetail_Page';
 import Admin_Dashboard from '../pages/adminPage/Admin_Dashboard';
 import SHAREFILE_PAGE from '../pages/shareFilesPage/ShareFiles_Page';
+import NOT_FOUND from "../pageHelper/notfound/NOT_FOUND"
 
 const Main = () => {  
     return (
@@ -35,15 +36,13 @@ const Main = () => {
                     <Route path="/admin">
                         <Admin_Dashboard />
                     </Route>
-                    <Route path="/shared_details">
-                       
+                    <Route path="/shared_details">                       
                         <SHAREFILE_PAGE/>
-                    </Route>
-                    
-                    <Route path="">
+                    </Route>                    
+                    {/* <Route path="">
                         <Banner backgroud={LMU_Munich_Landing} />
-                    </Route>
-                   
+                    </Route> */}
+                    <Route path='*' exact={true} component={NOT_FOUND} />
                 </Switch>
             </BrowserRouter>
         </>

@@ -1,6 +1,7 @@
 import React from 'react'
 import { useParams } from 'react-router-dom';
 import Connection from '../../../services/Connection';
+import NOT_FOUND from "../notfound/NOT_FOUND"
 // let s_banner_url = '';
 
 
@@ -17,6 +18,9 @@ const Banner = ({backgroud}) => {
     var con = new Connection();
     var data = con.getData();
     
+    if(!data[uni_id]) return (<></>)
+    if(subject_id && !data[uni_id]['subjects'][subject_id]) return (<></>)
+    if(program_id && !data[uni_id]['subjects'][subject_id]['programs'][program_id]) return (<></>)
     
     return (
         <>        

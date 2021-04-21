@@ -1,11 +1,10 @@
 import React, { useState, useEffect } from "react";
-import { useParams } from "react-router-dom";
+import Turtle_Formatter from "../../../services/Turtle_Formatter";
 import { SessionProvider, useSession } from "@inrupt/solid-ui-react";
 import { Button, Table,Modal,InputGroup,FormControl,Form } from "react-bootstrap";
 import {
   getDefaultSession,
   handleIncomingRedirect,
-  getThingAll,
   LDP,
 } from "@inrupt/solid-client-authn-browser";
 import { Session } from "@inrupt/solid-client-authn-browser";
@@ -13,7 +12,9 @@ import { Session } from "@inrupt/solid-client-authn-browser";
 import {
   getSolidDataset,
   getThing,
+  getThingAll,
   getStringNoLocale,
+  getStringNoLocaleAll,
   getUrlAll,
   getContainedResourceUrlAll,
   getSourceUrl,
@@ -21,7 +22,6 @@ import {
 } from "@inrupt/solid-client";
 
 import { FOAF, VCARD } from "@inrupt/vocab-common-rdf";
-import Turtle_Formatter from "../../../services/Turtle_Formatter";
 const $rdf = require('rdflib');
 
 const STORAGE_PREDICATE = "http://www.w3.org/ns/pim/space#storage";
