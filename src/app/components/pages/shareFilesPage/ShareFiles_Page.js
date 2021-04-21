@@ -251,8 +251,9 @@ const ShareFiles_Page = (props) => {
                 // login(myPodUrl);
                 //   }
                 setModalShow(false);
+                
               }}
-              onHide={() => setModalShow(false)}
+              onHide={() => {setModalShow(false); setLoadingModal(true);} }
             />
           </div>
 
