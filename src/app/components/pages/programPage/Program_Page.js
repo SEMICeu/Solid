@@ -17,11 +17,11 @@ function isValidURL(string) {
 }
 
 
-async function login(url) {
+async function login(url,u_id) {
   if (!session.info.isLoggedIn) {
     await session.login({
       oidcIssuer: url,
-      redirectUrl: "http://localhost:3000/shared_details",
+      redirectUrl: "http://localhost:3000/shared_details?u_id="+u_id,
     });
   }
 }
@@ -151,7 +151,7 @@ const Program_Page = () => {
         show={modalShow}
         onSubmitUrl={(myPodUrl) => {
           if (isValidURL(myPodUrl)) {
-            login(myPodUrl);
+            login(myPodUrl, uni_id);
           }
           setModalShow(false);
         }}
