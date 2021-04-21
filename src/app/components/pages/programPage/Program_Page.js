@@ -85,7 +85,9 @@ const Program_Page = () => {
 
   const programPageDetails = data[uni_id]["subjects"][subject_id]["programs"][program_id];  
   const courseDetails = programPageDetails["WhatWillYouStudy"];
-
+  
+  localStorage.setItem('subject',  data[uni_id]["subjects"][subject_id].name);
+  localStorage.setItem('program', data[uni_id]["subjects"][subject_id]["programs"][program_id].name);
   return (
     <div className="content container">
       <div className="content-block pb-20">

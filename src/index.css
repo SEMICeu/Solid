@@ -339,5 +339,7 @@ footer small {
 .customWidth{
   width: 245px;
 }
-
+.model-no-border{
+  border:none
+}
 

@@ -29,7 +29,7 @@ const Main = () => {
                         <Banner backgroud={program_banner} />
                         <PROGRAM_PAGE />
                     </Route>
-                    <Route path="/course_detail/:email">
+                    <Route path="/course_detail/:podurl">
                         <Banner backgroud={accounting} />
                         <APPLIEDCOURSEDETAIL_PAGE />
                     </Route>
