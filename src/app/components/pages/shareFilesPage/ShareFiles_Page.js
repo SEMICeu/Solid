@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
 import { SessionProvider, useSession } from "@inrupt/solid-ui-react";
-import { Button, Table,Modal,InputGroup,FormControl } from "react-bootstrap";
+import { Button, Table,Modal,InputGroup,FormControl,Form } from "react-bootstrap";
 import {
   getDefaultSession,
   handleIncomingRedirect,
@@ -17,13 +17,16 @@ import {
   getUrlAll,
   getContainedResourceUrlAll,
   getSourceUrl,
+  getFile,
 } from "@inrupt/solid-client";
 
 import { FOAF, VCARD } from "@inrupt/vocab-common-rdf";
+import Turtle_Formatter from "../../../services/Turtle_Formatter";
+const $rdf = require('rdflib');
 
 const STORAGE_PREDICATE = "http://www.w3.org/ns/pim/space#storage";
 
-const ShareFiles_Page = () => {
+const ShareFiles_Page = (props) => {
   const { session } = useSession();
   const [webId, setWebId] = useState(getDefaultSession().info.webId);
   const [resource, setResource] = useState(webId);
@@ -31,9 +34,55 @@ const ShareFiles_Page = () => {
   const [privateFileList, setPrivateFileList] = useState([]);
   const [modalShow, setModalShow] = React.useState(false);
   const [url,setUrl] = useState('');
+  const [doc,setDoc] = useState();
+  const [check,setCheck] = useState(true);
 
   console.log("ShareFiles_Page", session);
+//checkbox and designing
+  const renderPage = (modified_doc) =>{
+     return Object.keys(modified_doc).map((key) => {
+      return (<div key={key}>
+        <h3>{modified_doc[key].name}</h3>
+        
+        {modified_doc[key].tree!==undefined && Object.keys(modified_doc[key].tree).map((tree_key)=>{
+          return (<tr key={tree_key}><h4>{tree_key}</h4>
+             {Object.keys(modified_doc[key].tree[tree_key]).map((tree_tree_key)=>{
+              return (
+              <tr key={modified_doc[key].tree[tree_key]}>
+                <td>
+                  <Form.Group controlId={modified_doc[key].tree[tree_key]}>
+                    <Form.Check type="checkbox" checked={check}  />
+                  </Form.Group>
+                </td>
+               <td class="customWidth" >{modified_doc[key].tree[tree_key][tree_tree_key].name}</td>
+               
+               <td  >{modified_doc[key].tree[tree_key][tree_tree_key].value}</td>
+              </tr>);
+            }) }
+          </tr>);
+        }) }
 
+       {modified_doc[key].content!==undefined && Object.keys(modified_doc[key].content).map((content_key)=>{
+          return (modified_doc[key].content[content_key].name!==undefined && 
+          <tr key={modified_doc[key].content[content_key]}>
+             <tr  key={modified_doc[key].content[content_key]}>
+             <td>
+                  <Form.Group controlId={modified_doc[key].content[content_key]}>
+                    <Form.Check type="checkbox" checked={check}  />
+                  </Form.Group>
+                </td>
+            <td class="customWidth"  key={modified_doc[key].content[content_key].name}>
+           
+              {modified_doc[key].content[content_key].name}</td>
+            {modified_doc[key].content[content_key].value!==undefined && 
+              <td key={modified_doc[key].content[content_key].value}>{modified_doc[key].content[content_key].value}</td>}
+              </tr>
+          </tr>);
+        }) }
+        <br/>
+      </div>)
+    })
+  }
   function OpenFileModal(props) {
     const [inputPodUrl, setinputPodUrl] = useState("");
     const onSubmit = () => {
@@ -41,12 +90,12 @@ const ShareFiles_Page = () => {
       props.onSubmitUrl(inputPodUrl);
     //  setinputPodUrl("");
     };
-    if(props.url != undefined){
+    if(props.url !== undefined){
         //getData form solid
         try{
-       // var datas =  getSolidDataset(props.url , { fetch: session.fetch });
-        //const urls = getThing(getSourceUrl(datas, props.url));
-        //console.log('datas',datas);
+         
+        console.log("modified_doc in popup", typeof doc);
+       // let name = props.url.substring(url.lastIndexOf("/") + 1);
         }catch(e ){
             console.log('e',e);
         };
@@ -61,19 +110,19 @@ const ShareFiles_Page = () => {
       >
         <Modal.Header>
           <Modal.Title id="contained-modal-Enter-user-pod-url">
-            Please Enter your pod url
+          File Name :{props.url.substring(url.lastIndexOf("/") + 1)}
           </Modal.Title>
         </Modal.Header>
         <Modal.Body>
-          <InputGroup>
-            <FormControl
-              placeholder={props.url}
-              aria-label="pod url"
-              value={inputPodUrl}
-              onChange={(e) => setinputPodUrl(e.target.value)}
-              type="text"
-            />
-          </InputGroup>
+        <Table  borderless >
+        <thead>
+          <tr>
+          </tr>
+        </thead>
+        <tbody> {doc!== undefined && renderPage(doc)}</tbody>
+      </Table>
+
+         
         </Modal.Body>
         <Modal.Footer>
           <Button onClick={onSubmit}>Submit</Button>
@@ -97,10 +146,28 @@ const ShareFiles_Page = () => {
       console.log("Error ", ex);
     });
 
-    const shareFile = (url) =>{
+    const shareFile = async(url) =>{
         console.log('open URl : '+url);
         setModalShow(true);
         setUrl(url);
+        try{
+          var datas = await getFile(url, { fetch: session.fetch });
+         // const text = datas
+          //console.log('datas',datas);
+          let text = await datas.text();
+          let doc = $rdf.sym(url);
+          let store = $rdf.graph();
+          $rdf.parse(text, store, doc.uri, datas.type);  
+          let xml = $rdf.serialize(doc, store, datas.internal_resourceInfo.aclUrl, 'application/rdf+xml');
+          let formatter = new Turtle_Formatter();
+          let modified_doc = formatter.generate_doc(xml);
+          //console.log("modified_doc", modified_doc);
+       
+          
+          setDoc(modified_doc);
+          }catch(e ){
+              console.log('e',e);
+          };
     }
 
   const privateUrl = privateFileList.map((url) => {

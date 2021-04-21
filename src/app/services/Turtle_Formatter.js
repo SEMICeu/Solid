@@ -65,7 +65,7 @@ export default class Turtle_Formatter {
 
     // This function return the main title of each element
     get_mod_key(txt) {
-        return (txt[txt.length - 1] == "card#me") ? "Profile" : txt[txt.length - 1]
+        return (txt[txt.length - 1] === "card#me") ? "Profile" : txt[txt.length - 1]
     }
 
     // This function create the structure for each element
@@ -116,6 +116,8 @@ export default class Turtle_Formatter {
                 child_mod.name = this.toCapitalizedWords(child_name[child_name.length - 1]);
                 child_mod.value = sub_content.elements[0][sub_content.elements[0].type];
                 break;
+            default:
+               // do nothing
         }
         return child_mod;
     }

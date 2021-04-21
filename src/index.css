@@ -330,5 +330,8 @@ footer small {
   -webkit-box-shadow: 0 30px 60px 0 rgba(0, 0, 0, 0.116);
   box-shadow: 0 30px 60px 0 rgba(0,0,0,0.116);
 }
+.customWidth{
+  width: 245px;
+}
 
 
