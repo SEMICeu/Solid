@@ -1,6 +1,7 @@
 import React from 'react'
 import COURSE_MAIN from "./courses/Course_Main";
 import NEWS_MAIN from "../../pageHelper/news/News_Main"
+import NOT_FOUND from "../../pageHelper/notfound/NOT_FOUND"
 
 import { useParams } from 'react-router-dom';
 import Connection from '../../../services/Connection';
@@ -12,6 +13,10 @@ const Landing_Page = () => {
 
     var con = new Connection();
     var data = con.getData();
+
+    
+    if(!data[uni_id])
+    return (<NOT_FOUND />)
 
     const news = data[uni_id]['news'];
     const courses = data[uni_id]['subjects'];

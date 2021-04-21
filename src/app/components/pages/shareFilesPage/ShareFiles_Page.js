@@ -1,11 +1,10 @@
 import React, { useState, useEffect } from "react";
-import { useParams } from "react-router-dom";
+import Turtle_Formatter from "../../../services/Turtle_Formatter";
 import { SessionProvider, useSession } from "@inrupt/solid-ui-react";
 import { Button, Table,Modal,InputGroup,FormControl } from "react-bootstrap";
 import {
   getDefaultSession,
   handleIncomingRedirect,
-  getThingAll,
   LDP,
 } from "@inrupt/solid-client-authn-browser";
 import { Session } from "@inrupt/solid-client-authn-browser";
@@ -13,13 +12,16 @@ import { Session } from "@inrupt/solid-client-authn-browser";
 import {
   getSolidDataset,
   getThing,
+  getThingAll,
   getStringNoLocale,
+  getStringNoLocaleAll,
   getUrlAll,
   getContainedResourceUrlAll,
   getSourceUrl,
+  getFile,
 } from "@inrupt/solid-client";
 
-import { FOAF, VCARD } from "@inrupt/vocab-common-rdf";
+import { FOAF, VCARD, SCHEMA_INRUPT } from "@inrupt/vocab-common-rdf";
 
 const STORAGE_PREDICATE = "http://www.w3.org/ns/pim/space#storage";
 
@@ -31,8 +33,6 @@ const ShareFiles_Page = () => {
   const [privateFileList, setPrivateFileList] = useState([]);
   const [modalShow, setModalShow] = React.useState(false);
   const [url,setUrl] = useState('');
-
-  console.log("ShareFiles_Page", session);
 
   function OpenFileModal(props) {
     const [inputPodUrl, setinputPodUrl] = useState("");
@@ -97,10 +97,27 @@ const ShareFiles_Page = () => {
       console.log("Error ", ex);
     });
 
-    const shareFile = (url) =>{
+    const shareFile = async (url) =>{
         console.log('open URl : '+url);
         setModalShow(true);
         setUrl(url);
+
+
+        var datas = await getFile(url, { fetch: session.fetch });
+        let text = await datas.text()
+
+        
+        const $rdf = require('rdflib')
+        
+        // $rdf.fetcher.setCredentials(url, {fetch: session.fetch})
+        let doc = $rdf.sym(url);
+        let store = $rdf.graph();
+        $rdf.parse(text, store, doc.uri, datas.type);  // pass base URI
+        let xml = $rdf.serialize(doc, store, datas.internal_resourceInfo.aclUrl, 'application/rdf+xml');
+
+        let formatter = new Turtle_Formatter();
+        let modified_doc = formatter.generate_doc(xml);
+        console.log("modified_doc", modified_doc)
     }
 
   const privateUrl = privateFileList.map((url) => {

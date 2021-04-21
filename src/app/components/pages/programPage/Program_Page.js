@@ -4,7 +4,8 @@ import { useParams } from "react-router-dom";
 import Connection from '../../../services/Connection';
 import axios from "axios";
 import { Modal, Button, InputGroup, FormControl } from "react-bootstrap";
-import {Session} from "@inrupt/solid-client-authn-browser";
+import { Session } from "@inrupt/solid-client-authn-browser";
+import NOT_FOUND from "../../pageHelper/notfound/NOT_FOUND"
 
 const session = new Session();
 
@@ -29,7 +30,7 @@ function EnterPodUrlModal(props) {
   const onSubmit = () => {
     console.log("inputPodUrl ", inputPodUrl);
     props.onSubmitUrl(inputPodUrl);
-  //  setinputPodUrl("");
+    //  setinputPodUrl("");
   };
   return (
     <Modal
@@ -66,20 +67,21 @@ function EnterPodUrlModal(props) {
   );
 }
 const Program_Page = () => {
+
+
   const [key, setKey] = useState("home");
   const { subject_id } = useParams();
   const { program_id } = useParams();
   const { uni_id } = useParams();
-  
+  const [modalShow, setModalShow] = React.useState(false);
+
   var con = new Connection();
   var data = con.getData();
 
-  const programPageDetails =
-    data[uni_id]["subjects"][subject_id]["programs"][program_id];
-  const courseDetails = programPageDetails["WhatWillYouStudy"];
+  const programPageDetails = data[uni_id]["subjects"][subject_id]["programs"][program_id];
   
-  const [modalShow, setModalShow] = React.useState(false);
-
+  if (programPageDetails === undefined) return (<NOT_FOUND />)
+  const courseDetails = programPageDetails["WhatWillYouStudy"];
 
   return (
     <div className="content container">
@@ -113,7 +115,7 @@ const Program_Page = () => {
         <button
           type="button"
           className="btn btn-warning pt-3 pr-25 pb-3 pl-25 right-aligned"
-          onClick={() => {setModalShow(true);}}
+          onClick={() => { setModalShow(true); }}
         >
           Apply Now
         </button>
