@@ -14,22 +14,22 @@
   }
 
   .card-counter.primary{
-    background-color: #007bff;
+    background-color: #004494;
     color: #FFF;
   }
 
   .card-counter.danger{
-    background-color: #ef5350;
+    background-color: #DA2131;
     color: #FFF;
   }  
 
   .card-counter.success{
-    background-color: #66bb6a;
+    background-color: #467A39;
     color: #FFF;
   }  
 
   .card-counter.info{
-    background-color: #26c6da;
+    background-color: #4073AF;
     color: #FFF;
   }  
 

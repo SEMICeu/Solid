@@ -4,24 +4,9 @@ import { useSession } from "@inrupt/solid-ui-react";
 import { useHistory } from "react-router-dom";
 import Spinner from "../../pageHelper/Spinner/Spinner"
 import Check_Mark from "../../pageHelper/checkmark/Check_Mark"
-import {
-  Button,
-  Table,
-  Modal,
-  Form,
-} from "react-bootstrap";
-import {
-  getDefaultSession,
-  handleIncomingRedirect,
-} from "@inrupt/solid-client-authn-browser";
-import {
-  getSolidDataset,
-  getThing,
-  getUrlAll,
-  getContainedResourceUrlAll,
-  getSourceUrl,
-  getFile,
-} from "@inrupt/solid-client";
+import {Button,Table,Modal,Form} from "react-bootstrap";
+import {getDefaultSession,handleIncomingRedirect} from "@inrupt/solid-client-authn-browser";
+import {getSolidDataset,getThing,getUrlAll,getContainedResourceUrlAll,getSourceUrl,getFile} from "@inrupt/solid-client";
 import Connection from '../../../services/Connection';
 
 const $rdf = require("rdflib");
@@ -471,7 +456,7 @@ const ShareFiles_Page = (props) => {
                // console.log('ene', encodedUrl);
                 let fileName = url.substring(url.lastIndexOf("/") + 1);
                 let program = universityData[uni_id]["subjects"][subject_id].name;
-                let subject = universityData[uni_id]["subjects"][subject_id].name;
+                let subject = universityData[uni_id]["subjects"][subject_id].programs[program_id].name;
 
               /*  const { data, status } = await con.insertPrograms(encodedUrl,
                   program_id, program, uni_id, subject_id, subject, JSON.stringify(sharedData), podUrl, fileName);

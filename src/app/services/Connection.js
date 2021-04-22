@@ -13,7 +13,7 @@ import data from "../../assets/data/data.json"
 import login_data from "../../assets/data/login_data.json"
 import axios from 'axios';
 
-const endpoint = "https://jsonbox.io/box_e99491b289197c9b0829";
+const endpoint = "https://jsonbox.io/box_e99491b289197c9b0829/userData/";
 export default class Connection {
     constructor(){ console.debug("initializing connection");}
 
@@ -67,11 +67,19 @@ export default class Connection {
     }
 
     async fetchprograms(podurl){
-        return  axios.get(endpoint+"/userData/"+podurl);
+        let applications = [];
+        let response = await axios.get(endpoint);
+        let data = response.data;        
+        for(let key in data){
+            let app = data[key];
+            if(app.podUrl == podurl) applications.push(app);
+        }
+        console.log("Connection fetchApplicationsByUniId", response, applications)
+        return applications;
     }
     
     async insertPrograms(encodedUrl,programId,program,uni_id,subject_id,subject,sharedFileDetails,podUrl,fileName){
-       return axios.post(endpoint+"/userData/"+encodedUrl, { 
+       return axios.post(endpoint+encodedUrl, { 
             'program':program,
             "programId":programId,
             "uni_id":uni_id,
@@ -85,7 +93,7 @@ export default class Connection {
 
     async fetchApplicationsByUniId(uni_id){
         let applications = [];
-        let response = await axios.get(endpoint+"/userData/");
+        let response = await axios.get(endpoint);
         let data = response.data;
 
         for(let key in data){
