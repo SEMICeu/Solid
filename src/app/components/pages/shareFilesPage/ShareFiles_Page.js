@@ -85,14 +85,22 @@ const ShareFiles_Page = (props) => {
     console.log('modified_doc',modified_doc);
     return Object.keys(modified_doc).map((key) => {
       return (
-        <div key={key}>
-          <h3>{modified_doc[key].name}</h3>
-
+        <tr key={key}>
+          <td>{
+                (modified_doc[key].href)? <a href={modified_doc[key].href} target="_blank">{modified_doc[key].name}</a>
+                    : modified_doc[key].name
+                }</td>
+        <td>
+          <Table hover>
+            <tbody>
           {modified_doc[key].tree !== undefined &&
             Object.keys(modified_doc[key].tree).map((tree_key, index) => {
               return (
                 <tr key={tree_key}>
-                  <h4>{tree_key}</h4>
+                  <td>{tree_key}</td>
+                  <td>
+                    <Table hover>
+                      <tbody>
                   {Object.keys(modified_doc[key].tree[tree_key]).map(
                     (tree_tree_key, index) => {
                       const treName =
@@ -106,6 +114,12 @@ const ShareFiles_Page = (props) => {
                           ? modified_doc[key].tree[tree_key][tree_tree_key]
                             .value
                           : "";
+                          const trehref =
+                          modified_doc[key].tree[tree_key][tree_tree_key]
+                            .href !== undefined
+                            ? modified_doc[key].tree[tree_key][tree_tree_key]
+                              .href
+                            : "";
                       return (
                         <tr key={treName + ":" + treVal + ":" + index}>
                           <td>
@@ -145,6 +159,9 @@ const ShareFiles_Page = (props) => {
                       );
                     }
                   )}
+                  </tbody>
+                  </Table>
+                  </td>
                 </tr>
               );
             })}
@@ -162,9 +179,7 @@ const ShareFiles_Page = (props) => {
 
               return (
                 modified_doc[key].content[content_key].name !== undefined && (
-                  <tr
-                    key={modified_doc[key].content[content_key] + ":" + index}
-                  >
+                  
                     <tr
                       key={modified_doc[key].content[content_key] + ":" + index}
                     >
@@ -202,21 +217,21 @@ const ShareFiles_Page = (props) => {
                         </td>
                       )}
                     </tr>
-                  </tr>
+                  
                 )
               );
             })}
-          <br />
-        </div>
+
+          </tbody>
+          </Table>
+          </td>
+        </tr>
       );
     });
 
   };
   function OpenFileModal(props) {
     const onSubmit = () => {
-     
-
-
       props.onSubmit();
     };
 
@@ -251,10 +266,8 @@ const ShareFiles_Page = (props) => {
                     checked={selectAllcheck}
                   />
                 </Form.Group>
-                <Table borderless>
-                  <thead>
-                    <tr></tr>
-                  </thead>
+               
+                <Table hover>
                   <tbody> {doc !== undefined && renderPage(doc)}</tbody>
                 </Table>
               </Modal.Body>
@@ -462,15 +475,10 @@ const ShareFiles_Page = (props) => {
                   deletedKeys.forEach(element => {
                     let myData = element.split(':');
                     if(myData.includes('content')){
-                      // array.splice(index, 1);
                       copyDoc[myData[0]][myData[3]].splice(myData[5],1);
-                     //  delete copyDoc[myData[0]][myData[3]][myData[5]];
-                     
                     }
                     if(myData.includes('tree')){
-                      console.log('myData',myData);
                       copyDoc[myData[0]][myData[3]][myData[5]].splice(myData[7],1);
-                      //delete copyDoc[myData[0]][myData[3]][myData[5]][myData[7]];
                     }
                   });
                 }
@@ -495,13 +503,16 @@ const ShareFiles_Page = (props) => {
                   console.log('success');
                   setModalShow(false);
                   setSuccessModalShow(true);
-                  console.log('data', data);
                 } else {
                   console.log('error while inserting db');
                 }
 
               }}
-              onHide={() => { setModalShow(false); setLoadingModal(true); }}
+              onHide={() => { 
+                setCheckBoxObj({});
+                setSelectAllcheck(false);
+                setModalShow(false); 
+                setLoadingModal(true); }}
             />
             <SuccessModal
               show={successModalShow}
