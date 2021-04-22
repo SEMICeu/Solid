@@ -17,8 +17,6 @@ const Course_Page = () => {
 
   const pageDetails = data[uni_id]["subjects"][subject_id];
   //const courses =  data['uni-id']['subjects'][subject_id]['programs'];
-  console.log("courses ", pageDetails["programs"]);
-  console.log("subject_id", subject_id);
   return (
     <div className="content container">
       <h3>{pageDetails["course-page-heading"]}</h3>

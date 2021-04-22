@@ -28,7 +28,6 @@ async function login(url,u_id,subject_id,program_id) {
 function EnterPodUrlModal(props) {
   const [inputPodUrl, setinputPodUrl] = useState("");
   const onSubmit = () => {
-    console.log("inputPodUrl ", inputPodUrl);
     props.onSubmitUrl(inputPodUrl);
     //  setinputPodUrl("");
   };

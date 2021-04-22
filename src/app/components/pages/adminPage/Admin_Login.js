@@ -32,7 +32,7 @@ const Admin_Login = ({ setToken }) => {
             if (token != null) setToken(token)
             else setBInvalidPassword(true)   
             setLoading(false);         
-         }, 3000);
+         }, 1500);
     }
 
     return (

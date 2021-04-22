@@ -8,7 +8,6 @@ import Connection from '../../../services/Connection';
 
 
 const Landing_Page = () => {
-    console.log("landing", useParams())
     const { uni_id } = useParams();
 
     var con = new Connection();
@@ -22,7 +21,6 @@ const Landing_Page = () => {
     const courses = data[uni_id]['subjects'];
     //local Storage: store loginId
     
-    console.log('courses', courses);
     return (
         <div className="content container">
             <div className="content-block">

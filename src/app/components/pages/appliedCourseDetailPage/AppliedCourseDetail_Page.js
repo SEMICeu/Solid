@@ -53,16 +53,10 @@ const AppliedCourseDetail_Page = () => {
   let load_application = async () =>{
     let con = new Connection();
     let programs = await con.fetchprograms(session.info.webId.replace("profile/card#me",""))
-    console.log(programs);
-    programs.forEach(element => {
-      console.log('programs',JSON.parse(element.sharedFileDetails));
-    });
-   
     setProgramList(programs)
   }
 
   useEffect(() => {
-    console.log("session", session)
     const urlParams = new URLSearchParams(window.location.search);
     if(urlParams.get('code')){
       setbLoading(true)
@@ -136,8 +130,6 @@ function ViewApplicationPreview(props) {
   // const [selected_application, set_selected_application] = useState({});
   if (!selected_application.sharedFileDetails) { return (<></>) }
   let application = JSON.parse(selected_application.sharedFileDetails);
-  console.log(application)
-
 
   return (
       <Modal
