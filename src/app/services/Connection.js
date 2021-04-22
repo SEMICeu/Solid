@@ -35,6 +35,7 @@ export default class Connection {
         return user;
     }
 
+    //TODO
     async getUniUserByToken(user_id){
         let user = {};
         for(let key in login_data.logins){
@@ -61,7 +62,7 @@ export default class Connection {
         }
         if(Object.keys(user).length === 0) return null;
 
-        return user.id;
+        return user.id; //TODO
         // return user.token;
     }
 
@@ -80,6 +81,19 @@ export default class Connection {
             "podUrl":podUrl,
             "sharedFile":fileName
            })
+    }
+
+    async fetchApplicationsByUniId(uni_id){
+        let applications = [];
+        let response = await axios.get(endpoint+"/userData/");
+        let data = response.data;
+
+        for(let key in data){
+            let app = data[key];
+            if(app.uni_id == uni_id) applications.push(app);
+        }
+        console.log("Connection fetchApplicationsByUniId", response, applications)
+        return applications;
     }
 
     GUID() {
