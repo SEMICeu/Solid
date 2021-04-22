@@ -74,7 +74,6 @@ export default class Connection {
             let app = data[key];
             if(app.podUrl == podurl) applications.push(app);
         }
-        console.log("Connection fetchApplicationsByUniId", response, applications)
         return applications;
     }
     
@@ -100,7 +99,6 @@ export default class Connection {
             let app = data[key];
             if(app.uni_id == uni_id) applications.push(app);
         }
-        console.log("Connection fetchApplicationsByUniId", response, applications)
         return applications;
     }
 
