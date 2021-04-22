@@ -70,7 +70,7 @@ export default class Connection {
     }
     
     async insertPrograms(encodedUrl,programId,program,uni_id,subject_id,subject,sharedFileDetails,podUrl,fileName){
-       return axios.post(endpoint+"/shared/"+encodedUrl, { 
+       return axios.post(endpoint+"/userData/"+encodedUrl, { 
             'program':program,
             "programId":programId,
             "uni_id":uni_id,
