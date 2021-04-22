@@ -16,36 +16,46 @@ export default class Turtle_Formatter {
         let mod_content = {};
         // For each parent element
         for (let key in file_content["elements"][0]["elements"]) {
-            let content = file_content["elements"][0]["elements"][key];
-            let heading = content.attributes["rdf:about"].split("/")
-            // Getting the key field of the parent
-            let mod_key = this.get_mod_key(heading);
-            mod_content[mod_key] = this.generate_mod_content(mod_key, content.attributes["rdf:about"])
-            // For each element of the parent element
-            for (let sub_key in content.elements) {
-                let sub_content = content.elements[sub_key];
-                let sub_mod_content = []
-                sub_mod_content.content = []
-                if (this.is_parse_type(sub_content)) {
-                    if (!mod_content[mod_key]["tree"]) {
-                        mod_content[mod_key]["tree"] = {}
+            try {
+                let content = file_content["elements"][0]["elements"][key];
+                let heading = content.attributes["rdf:about"].split("/")
+                // Getting the key field of the parent
+                let mod_key = this.get_mod_key(heading);
+                mod_content[mod_key] = this.generate_mod_content(mod_key, content.attributes["rdf:about"])
+                // For each element of the parent element
+                for (let sub_key in content.elements) {
+                    try {
+                        let sub_content = content.elements[sub_key];
+                        let sub_mod_content = []
+                        sub_mod_content.content = []
+                        if (this.is_parse_type(sub_content)) {
+                            if (!mod_content[mod_key]["tree"]) {
+                                mod_content[mod_key]["tree"] = {}
+                            }
+                            let item_name = sub_content.name.split(":");
+                            let identifier = this.toCapitalizedWords(item_name[item_name.length - 1])
+                            mod_content[mod_key]["tree"][identifier] = []
+                            // For each child element
+                            for (let child_key in sub_content.elements[0].elements) {
+                                let child = sub_content.elements[0].elements[child_key];
+                                let child_mod = this.generate_parse_elements(child);
+                                mod_content[mod_key]["tree"][identifier].push(child_mod)
+                            }
+                        } else if (sub_content.attributes && sub_content.attributes["rdf:datatype"]) {
+                                mod_content[mod_key]["content"].push(this.generate_datatype_elements(sub_content))
+                        } else if (sub_content.attributes && sub_content.attributes["rdf:resource"]) {
+                                mod_content[mod_key]["content"].push(this.generate_resource_elements(sub_content))
+                        } else {
+                            mod_content[mod_key]["content"].push(this.generate_other_elements(sub_content))
+                        }
+
+                    } catch(e){
+                        console.error(e)
                     }
-                    let item_name = sub_content.name.split(":");
-                    let identifier = this.toCapitalizedWords(item_name[item_name.length - 1])
-                    mod_content[mod_key]["tree"][identifier] = []
-                    // For each child element
-                    for (let child_key in sub_content.elements[0].elements) {
-                        let child = sub_content.elements[0].elements[child_key];
-                        let child_mod = this.generate_parse_elements(child);
-                        mod_content[mod_key]["tree"][identifier].push(child_mod)
-                    }
-                } else if (sub_content.attributes && sub_content.attributes["rdf:datatype"]) {
-                        mod_content[mod_key]["content"].push(this.generate_datatype_elements(sub_content))
-                } else if (sub_content.attributes && sub_content.attributes["rdf:resource"]) {
-                        mod_content[mod_key]["content"].push(this.generate_resource_elements(sub_content))
-                } else {
-                    mod_content[mod_key]["content"].push(this.generate_other_elements(sub_content))
                 }
+
+            } catch(e){
+                console.error(e)
             }
         }
         return mod_content;
