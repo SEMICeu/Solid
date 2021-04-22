@@ -301,13 +301,13 @@ const ShareFiles_Page = (props) => {
     return (
       <Modal
         {...props}
-        size="lg"
+        size="md"
         centered
       >
         <Modal.Body>
           <h2 className="text-center">Thank You!</h2>
           <Check_Mark />
-          <p className="mb-30"> The application process was success. Press the following button to check the application status. </p>
+          <span className="text-center mb-30"> The application process was success. <br />Press the following button to check the application status. </span>
           <Button className="btn-defaut text-center" onClick={props.onHide}>
             check application status
           </Button>
