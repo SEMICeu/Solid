@@ -23,7 +23,6 @@ const Dashboard_Content = ({ user }) => {
         // const [selected_application, set_selected_application] = useState({});
         if (!selected_application.sharedFileDetails) { return (<></>) }
         let application = JSON.parse(selected_application.sharedFileDetails);
-        console.log(application)
 
 
         return (

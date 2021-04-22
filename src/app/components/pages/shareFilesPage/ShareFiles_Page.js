@@ -74,7 +74,6 @@ const ShareFiles_Page = (props) => {
     }
     setCheckBoxObj({ ...checkBoxObj, ...mergeObj });
     setSelectAllcheck(!selectAllcheck);
-    console.log('checkBoxObj',checkBoxObj);
 
   }
   const handleCheckChange = (id) => {
@@ -82,7 +81,6 @@ const ShareFiles_Page = (props) => {
   };
 
   const renderPage = (modified_doc) => {
-    console.log('modified_doc',modified_doc);
     return Object.keys(modified_doc).map((key) => {
       return (
         <div key={key}>
@@ -213,10 +211,8 @@ const ShareFiles_Page = (props) => {
 
   };
   function OpenFileModal(props) {
-    const onSubmit = () => {
-     
-
-
+    const onSubmit = () => {       
+     setLoadingModal(true);
       props.onSubmit();
     };
 
@@ -315,7 +311,6 @@ const ShareFiles_Page = (props) => {
     });
 
   const shareFile = async (url) => {
-    console.log("open URl : " + url);
     setLoadingModal(true);
     setModalShow(true);
 
@@ -468,17 +463,13 @@ const ShareFiles_Page = (props) => {
                      
                     }
                     if(myData.includes('tree')){
-                      console.log('myData',myData);
                       copyDoc[myData[0]][myData[3]][myData[5]].splice(myData[7],1);
                       //delete copyDoc[myData[0]][myData[3]][myData[5]][myData[7]];
                     }
                   });
                 }
           
-                let universityData = con.getData();
-               
-                
-                console.log('copyDoc',copyDoc);
+                let universityData = con.getData();               
 
                 const encodedUrl = encodeURI(podUrl);
                // console.log('sharedFileDetails ', JSON.stringify(copyDoc));
@@ -492,10 +483,8 @@ const ShareFiles_Page = (props) => {
 
 
                 if (status === 200) {
-                  console.log('success');
                   setModalShow(false);
                   setSuccessModalShow(true);
-                  console.log('data', data);
                 } else {
                   console.log('error while inserting db');
                 }
