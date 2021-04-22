@@ -53,7 +53,7 @@ const ShareFiles_Page = (props) => {
 
       for (let key in tree) {
         for (let i = 0; i < tree[key].length; i++) {
-          const tree_key = id+':name:'+modified_doc[id].name+':tree:tree_key:'+key+':tree_tree_key'+i+':name:'+ tree[key][i].name + ":value:" + tree[key][i].value;
+          const tree_key = id+':name:'+modified_doc[id].name+':tree:tree_key:'+key+':tree_tree_key:'+i+':name:'+ tree[key][i].name + ":value:" + tree[key][i].value;
                                
           //const tree_key = tree[key][i].name + ':' + tree[key][i].value + ':' + i;
           if (!checkboxIndexs.has(tree_key)) {
@@ -117,12 +117,12 @@ const ShareFiles_Page = (props) => {
                                 defaultValue="true"
                                 onChange={() => {
                                   handleCheckChange(
-                                    key+':name:'+modified_doc[key].name+':tree:tree_key:'+tree_key+':tree_tree_key'+tree_tree_key+':name:'+ treName + ":value:" + treVal
+                                    key+':name:'+modified_doc[key].name+':tree:tree_key:'+tree_key+':tree_tree_key:'+tree_tree_key+':name:'+ treName + ":value:" + treVal
                                   );
                                 }}
                                 checked={
                                   checkBoxObj[
-                                    key+':name:'+modified_doc[key].name+':tree:tree_key:'+tree_key+':tree_tree_key'+tree_tree_key+':name:'+ treName + ":value:" + treVal
+                                    key+':name:'+modified_doc[key].name+':tree:tree_key:'+tree_key+':tree_tree_key:'+tree_tree_key+':name:'+ treName + ":value:" + treVal
                                   ]
                                 }
                               />
@@ -364,6 +364,39 @@ const ShareFiles_Page = (props) => {
       </tr>
     );
   });
+  function clone(obj) {
+    var copy;
+
+    // Handle the 3 simple types, and null or undefined
+    if (null == obj || "object" != typeof obj) return obj;
+
+    // Handle Date
+    if (obj instanceof Date) {
+        copy = new Date();
+        copy.setTime(obj.getTime());
+        return copy;
+    }
+
+    // Handle Array
+    if (obj instanceof Array) {
+        copy = [];
+        for (var i = 0, len = obj.length; i < len; i++) {
+            copy[i] = clone(obj[i]);
+        }
+        return copy;
+    }
+
+    // Handle Object
+    if (obj instanceof Object) {
+        copy = {};
+        for (var attr in obj) {
+            if (obj.hasOwnProperty(attr)) copy[attr] = clone(obj[attr]);
+        }
+        return copy;
+    }
+
+    throw new Error("Unable to copy obj! Its type isn't supported.");
+}
   //read files
   useEffect(() => {
     if (!session || !session.info.isLoggedIn) return;
@@ -417,49 +450,45 @@ const ShareFiles_Page = (props) => {
               show={modalShow}
               onSubmit={async () => {
                 let deletedKeys = [];
-
-                Object.keys(doc).forEach(function (key) {
-                  console.log('');
-                });
-               // console.log('deletedKeys',deletedKeys);
+                let copyDoc = clone(doc);
 
                Object.keys(checkBoxObj).forEach(function (key, value) {
                 if (checkBoxObj[key] === false) {
                   deletedKeys.push(key);
-                 // delete checkBoxObj[key];
                 }
               });
+             
                 if(deletedKeys.length>0){
                   deletedKeys.forEach(element => {
-                    console.log('element',element);
+                    let myData = element.split(':');
+                    if(myData.includes('content')){
+                      // array.splice(index, 1);
+                      copyDoc[myData[0]][myData[3]].splice(myData[5],1);
+                     //  delete copyDoc[myData[0]][myData[3]][myData[5]];
+                     
+                    }
+                    if(myData.includes('tree')){
+                      console.log('myData',myData);
+                      copyDoc[myData[0]][myData[3]][myData[5]].splice(myData[7],1);
+                      //delete copyDoc[myData[0]][myData[3]][myData[5]][myData[7]];
+                    }
                   });
                 }
-                // let sharedFileDetails = doc;
+          
                 let universityData = con.getData();
-               // console.log('checkBoxObj', doc);
-
-                let sharedData = [];
-                //  arra = Object.keys(checkBoxObj);
-
-                Object.keys(checkBoxObj).forEach(function (key) {
-                  sharedData.push(key);
-                });
-                var mergeObj = {};
-                const contentArr = [];
                
-               // console.log('mergeObj',mergeObj);
-
-              //  console.log('sharedDetails', sharedData);
+                
+                console.log('copyDoc',copyDoc);
 
                 const encodedUrl = encodeURI(podUrl);
-                //console.log('sharedFileDetails ', JSON.stringify(sharedData));
+               // console.log('sharedFileDetails ', JSON.stringify(copyDoc));
                // console.log('ene', encodedUrl);
                 let fileName = url.substring(url.lastIndexOf("/") + 1);
                 let program = universityData[uni_id]["subjects"][subject_id].name;
                 let subject = universityData[uni_id]["subjects"][subject_id].programs[program_id].name;
 
-              /*  const { data, status } = await con.insertPrograms(encodedUrl,
-                  program_id, program, uni_id, subject_id, subject, JSON.stringify(sharedData), podUrl, fileName);
+                const { data, status } = await con.insertPrograms(encodedUrl,
+                  program_id, program, uni_id, subject_id, subject, JSON.stringify(copyDoc), podUrl, fileName);
 
 
                 if (status === 200) {
@@ -470,7 +499,7 @@ const ShareFiles_Page = (props) => {
                 } else {
                   console.log('error while inserting db');
                 }
-*/
+
               }}
               onHide={() => { setModalShow(false); setLoadingModal(true); }}
             />

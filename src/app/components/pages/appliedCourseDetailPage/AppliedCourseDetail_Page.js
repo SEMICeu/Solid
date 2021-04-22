@@ -53,7 +53,11 @@ const AppliedCourseDetail_Page = () => {
   let load_application = async () =>{
     let con = new Connection();
     let programs = await con.fetchprograms(session.info.webId.replace("profile/card#me",""))
-    console.log(programs)
+    console.log(programs);
+    programs.forEach(element => {
+      console.log('programs',JSON.parse(element.sharedFileDetails));
+    });
+   
     setProgramList(programs)
   }
 
