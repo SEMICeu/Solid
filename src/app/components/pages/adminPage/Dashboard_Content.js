@@ -6,6 +6,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faCheckSquare, faCoffee } from '@fortawesome/fontawesome-free-solid'
 import Table from 'react-bootstrap/Table';
 import { Modal, Button, InputGroup, FormControl } from "react-bootstrap";
+import Spinner from "../../pageHelper/Spinner/Spinner"
 
 
 function format_date(txt) {
@@ -106,6 +107,7 @@ const Dashboard_Content = ({ user }) => {
     const [subject_count, set_subject_count] = useState(0);
     const [program_count, set_program_count] = useState(0);
     const [b_data_loaded, setDataLoad] = useState(false);
+    const [b_data_loading, setDataLoading] = useState(true);
     const [b_show_modal, set_show_modal] = useState(false);
     fontawesome.library.add(faCheckSquare, faCoffee);
 
@@ -130,12 +132,15 @@ const Dashboard_Content = ({ user }) => {
             }
             set_subject_count(sub_count);
             set_program_count(pro_count)
+            setDataLoading(false)
         }
     })
 
     useEffect(() => {
         if (user && user.university_id && !b_data_loaded) load_data();
     })
+
+    if(b_data_loading) return (<Spinner />)
 
     return (
         <div className="mt-30">
