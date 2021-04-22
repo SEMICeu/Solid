@@ -3,7 +3,8 @@ import { useParams } from 'react-router-dom';
 //import {useEasybase} from 'easybase-react';
 import {useEffect} from 'react';
 import axios from 'axios';
-import Table from 'react-bootstrap/Table'
+import Table from 'react-bootstrap/Table';
+import Connection from '../../../services/Connection';
 
 const endpoint = "https://jsonbox.io/box_e99491b289197c9b0829";
 const AppliedCourseDetail_Page = () => {
@@ -13,7 +14,8 @@ const AppliedCourseDetail_Page = () => {
 
   //const { Frame, configureFrame, sync } = useEasybase();
 const fetchPrograms = async() =>{
-  const { data,status} = await axios.get(endpoint+"/shared/"+podurl);
+  var con = new Connection();
+  const { data,status} = await con.fetchprograms();
   if(status === 200){
     console.log(data);
     setProgramList(data);

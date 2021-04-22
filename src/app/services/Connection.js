@@ -11,7 +11,9 @@
 
 import data from "../../assets/data/data.json"
 import login_data from "../../assets/data/login_data.json"
+import axios from 'axios';
 
+const endpoint = "https://jsonbox.io/box_e99491b289197c9b0829";
 export default class Connection {
     constructor(){ console.debug("initializing connection");}
 
@@ -61,6 +63,23 @@ export default class Connection {
 
         return user.id;
         // return user.token;
+    }
+
+    async fetchprograms(podurl){
+        return  axios.get(endpoint+"/shared/"+podurl);
+    }
+    
+    async insertPrograms(encodedUrl,programId,program,uni_id,subject_id,subject,sharedFileDetails,podUrl,fileName){
+       return axios.post(endpoint+"/shared/"+encodedUrl, { 
+            'program':program,
+            "programId":programId,
+            "uni_id":uni_id,
+            "subjectId":subject_id,
+            "subject":subject,
+            "sharedFileDetails":sharedFileDetails,
+            "podUrl":podUrl,
+            "sharedFile":fileName
+           })
     }
 
     GUID() {

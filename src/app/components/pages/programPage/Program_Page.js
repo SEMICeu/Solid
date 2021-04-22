@@ -17,11 +17,11 @@ function isValidURL(string) {
 }
 
 
-async function login(url,u_id) {
+async function login(url,u_id,subject_id,program_id) {
   if (!session.info.isLoggedIn) {
     await session.login({
       oidcIssuer: url,
-      redirectUrl: "http://localhost:3000/shared_details?u_id="+u_id,
+      redirectUrl: "http://localhost:3000/shared_details?uni_id="+u_id+'&subject_id='+subject_id+'&program_id='+program_id,
     });
   }
 }
@@ -86,8 +86,7 @@ const Program_Page = () => {
   const programPageDetails = data[uni_id]["subjects"][subject_id]["programs"][program_id];  
   const courseDetails = programPageDetails["WhatWillYouStudy"];
   
-  localStorage.setItem('subject',  data[uni_id]["subjects"][subject_id].name);
-  localStorage.setItem('program', data[uni_id]["subjects"][subject_id]["programs"][program_id].name);
+ 
   return (
     <div className="content container">
       <div className="content-block pb-20">
@@ -153,7 +152,7 @@ const Program_Page = () => {
         show={modalShow}
         onSubmitUrl={(myPodUrl) => {
           if (isValidURL(myPodUrl)) {
-            login(myPodUrl, uni_id);
+            login(myPodUrl, uni_id,subject_id,program_id);
           }
           setModalShow(false);
         }}

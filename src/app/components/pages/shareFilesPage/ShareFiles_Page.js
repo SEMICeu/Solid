@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { useParams } from 'react-router-dom';
 import Turtle_Formatter from "../../../services/Turtle_Formatter";
 import { SessionProvider, useSession } from "@inrupt/solid-ui-react";
 import { useHistory } from "react-router-dom";
@@ -30,13 +31,20 @@ import {
   getSourceUrl,
   getFile,
 } from "@inrupt/solid-client";
+import Connection from '../../../services/Connection';
 
 import { FOAF, VCARD } from "@inrupt/vocab-common-rdf";
 const $rdf = require("rdflib");
-
+const  con = new Connection();
 const STORAGE_PREDICATE = "http://www.w3.org/ns/pim/space#storage";
 
 const ShareFiles_Page = (props) => {
+  ///uId,Program,subject from usePrams
+  //programId,program,uni_id,subjectId,subject,
+  //u_id+'&subject_id='+subject_id+'&program_id='+program_id
+  
+  const search = window.location.search;
+  const params = new URLSearchParams(search);
   const  history = useHistory();
   const { session } = useSession();
   const [webId, setWebId] = useState(getDefaultSession().info.webId);
@@ -52,8 +60,11 @@ const ShareFiles_Page = (props) => {
   const [podUrl,setpodUrl]=useState();
   const [is_loading, setLoading] = useState(true);
   const [is_loading_modal, setLoadingModal] = useState(true);
-  const endpoint = "https://jsonbox.io/box_e99491b289197c9b0829";
-  
+ //const {uni_id,subject_id,program_id} = useParams();
+   const uni_id = params.get('uni_id');
+   const subject_id = params.get('subject_id');
+   const program_id = params.get('program_id');
+   
 
   const selectAll = (modified_doc) =>{
     let checkboxIndexs = new Set(); 
@@ -414,34 +425,32 @@ const ShareFiles_Page = (props) => {
                 
                 
                     localStorage.setItem('podUrl',  podUrl);
-                    let subject = localStorage.getItem('subject');
-                    let program = localStorage.getItem('program');
+                    // insertPrograms(encodedUrl,programId,program,uni_id,subject_id,subject,sharedFileDetails,podUrl,fileName){
                     let sharedFileDetails = doc;
+                    let universityData = con.getData();
                     //insert to db
-                    console.log('program ',program);
-                    console.log('subject ',subject);
+                    //const {u_id,subject_id,program_id} = useParams();
+                    
                     const encodedUrl = encodeURI(podUrl);
                     console.log('sharedFileDetails ',JSON.stringify(sharedFileDetails));
                     console.log('ene',encodedUrl);
-                    axios.post(endpoint+"/shared/"+encodedUrl, { 
-                      'program':program,
-                      "subject":subject,
-                      "sharedFileDetails":JSON.stringify(sharedFileDetails),
-                      "podUrl":podUrl,
-                      "sharedFile":url.substring(url.lastIndexOf("/") + 1)
-                     })
-                    .then(res => {
-                      console.log(res);
-                      console.log(res.data);
-                      if(res.status==200){
+                    let fileName = url.substring(url.lastIndexOf("/") + 1);
+                    let program = universityData[uni_id]["subjects"][subject_id].name;
+                    let subject = universityData[uni_id]["subjects"][subject_id].name;
+
+                    const { data,status} = await con.insertPrograms(encodedUrl,
+                      program_id,program,uni_id,subject_id,subject,JSON.stringify(sharedFileDetails),podUrl,fileName);
+                    
+                    
+                      if(status===200){
                         console.log('success');
                         setModalShow(false);
                         setSuccessModalShow(true);
+                        console.log('data',data);
                       }else{
                         console.log('error while inserting db');
                       }
-                    })
-                    
+                   
                   }}
               onHide={() => {setModalShow(false); setLoadingModal(true);} }
             />
