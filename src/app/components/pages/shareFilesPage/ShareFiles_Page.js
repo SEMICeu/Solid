@@ -1,31 +1,21 @@
 import React, { useState, useEffect } from "react";
-import { useParams } from 'react-router-dom';
 import Turtle_Formatter from "../../../services/Turtle_Formatter";
-import { SessionProvider, useSession } from "@inrupt/solid-ui-react";
+import { useSession } from "@inrupt/solid-ui-react";
 import { useHistory } from "react-router-dom";
 import Spinner from "../../pageHelper/Spinner/Spinner"
 import {
   Button,
   Table,
   Modal,
-  InputGroup,
-  FormControl,
   Form,
-  Alert,
 } from "react-bootstrap";
 import {
   getDefaultSession,
   handleIncomingRedirect,
-  LDP,
 } from "@inrupt/solid-client-authn-browser";
-import { Session } from "@inrupt/solid-client-authn-browser";
-import axios from 'axios';
 import {
   getSolidDataset,
   getThing,
-  getThingAll,
-  getStringNoLocale,
-  getStringNoLocaleAll,
   getUrlAll,
   getContainedResourceUrlAll,
   getSourceUrl,
@@ -33,15 +23,11 @@ import {
 } from "@inrupt/solid-client";
 import Connection from '../../../services/Connection';
 
-import { FOAF, VCARD } from "@inrupt/vocab-common-rdf";
 const $rdf = require("rdflib");
 const  con = new Connection();
 const STORAGE_PREDICATE = "http://www.w3.org/ns/pim/space#storage";
 
 const ShareFiles_Page = (props) => {
-  ///uId,Program,subject from usePrams
-  //programId,program,uni_id,subjectId,subject,
-  //u_id+'&subject_id='+subject_id+'&program_id='+program_id
   
   const search = window.location.search;
   const params = new URLSearchParams(search);
@@ -55,57 +41,57 @@ const ShareFiles_Page = (props) => {
   const [url, setUrl] = useState("");
   const [doc, setDoc] = useState();
   const [checkBoxObj, setCheckBoxObj] = useState({});
-  const [selectAllcheck,setSelectAllcheck] = useState();
+  const [selectAllcheck,setSelectAllcheck] = useState(false);
   const [successModalShow,setSuccessModalShow]=useState();
   const [podUrl,setpodUrl]=useState();
   const [is_loading, setLoading] = useState(true);
-  const [is_loading_modal, setLoadingModal] = useState(true);
- //const {uni_id,subject_id,program_id} = useParams();
+  const [is_loading_modal, setLoadingModal] = useState(false);
    const uni_id = params.get('uni_id');
    const subject_id = params.get('subject_id');
    const program_id = params.get('program_id');
-   
+   const [sharedFileDetails,setSharedFileDetails]=useState([]);
 
   const selectAll = (modified_doc) =>{
     let checkboxIndexs = new Set(); 
-      //setAllcheck box to true
       for (let id in modified_doc) {
-      //  console.log(id, modified_doc[id]);
         let content = modified_doc[id].content;
         let tree = modified_doc[id].tree;
         for (let index in content) {
-          checkboxIndexs.add(content[index].name+':'+content[index].value+':'+index);
-
+          const content_key = content[index].name+':'+content[index].value+':'+index;
+          if(!checkboxIndexs.has(content_key)){
+            checkboxIndexs.add(content_key);
+          }
+          
         }
 
         for (let key in tree) {
           for(let i=0;i<tree[key].length;i++){
-             checkboxIndexs.add(tree[key][i].name+':'+tree[key][i].value+':'+i);
+            const tree_key = tree[key][i].name+':'+tree[key][i].value+':'+i;
+            if(!checkboxIndexs.has(tree_key)){
+              checkboxIndexs.add(tree_key);
+            }
           }
         }
       }
-      //console.log('checkboxIndexs',checkboxIndexs);
-      var arr = Array.from(checkboxIndexs);
-      for(let val in arr){
+     var checkboxArray = Array.from(checkboxIndexs);
+     var mergeObj = {};
+      for(let val in checkboxArray){
        
-        let eleme = arr[val];
-        console.log('ele',eleme);
-        //setPrivateFileList((urlList) => [...urlList, urls[id].internal_url]);
-        setCheckBoxObj({ ...checkBoxObj, ...{ [eleme]: true } });
-        
+        let element = checkboxArray[val];
+        let obj  = {
+          [element]: !selectAllcheck
+        }
+        mergeObj = {...mergeObj,...obj};
       }
+      setCheckBoxObj({...checkBoxObj,...mergeObj});
       setSelectAllcheck(!selectAllcheck);
-     // const [selectAllcheck,setSelectAllcheck] = useState();
+     
   }
   const handleCheckChange = (id) => {
     setCheckBoxObj({ ...checkBoxObj, ...{ [id]: !checkBoxObj[id] } });
-    console.log("checkbox", checkBoxObj);
   };
-  //console.log("ShareFiles_Page", session);
-  //checkbox and designing
+ 
   const renderPage = (modified_doc) => {
-    
-    //selectAll(modified_doc);
     return Object.keys(modified_doc).map((key) => {
       return (
         <div key={key}>
@@ -237,12 +223,18 @@ const ShareFiles_Page = (props) => {
   };
   function OpenFileModal(props) {
     const onSubmit = () => {
-       props.onSubmit();
-      //  setinputPodUrl("");
+      Object.keys(checkBoxObj).forEach(function(key,value){
+        if (checkBoxObj[key] === false) {
+          delete checkBoxObj[key];
+        }
+      });
+      
+      
+     props.onSubmit();
     };
-   // setLoadingModal(true);
-  //  setCheckBoxObj();
+   
     return (
+     
       <Modal
         {...props}
         size="lg"
@@ -275,18 +267,18 @@ const ShareFiles_Page = (props) => {
           </Table>
         </Modal.Body>
         <Modal.Footer>
-        <Button onClick={onSubmit} className="btn-defaut">Submit Application</Button>
-          {/*
-            (!is_loading_modal) ?
+         
+           { (!is_loading_modal) ?
               <Button onClick={onSubmit} className="btn-defaut">Submit Application</Button>
             :
-            ""
-          */}
+            ""}
+          
           <Button className="btn-warning" onClick={props.onHide}>
             Close
           </Button>
         </Modal.Footer>
       </Modal>
+    
     );
   }
   
@@ -327,6 +319,7 @@ const ShareFiles_Page = (props) => {
     
     setUrl(url);
     try {
+      setLoadingModal(true);
       var datas = await getFile(url, { fetch: session.fetch });
       // const text = datas
       //console.log('datas',datas);
@@ -345,7 +338,7 @@ const ShareFiles_Page = (props) => {
       //console.log("modified_doc", modified_doc);
 
       setDoc(modified_doc);
-      
+      setLoadingModal(false);
       setModalShow(true);
     // console.log('checkBoxObj',checkBoxObj);
     } catch (e) {
@@ -423,23 +416,30 @@ const ShareFiles_Page = (props) => {
               show={modalShow}
               onSubmit={async() => {
                 
-                
-                    localStorage.setItem('podUrl',  podUrl);
-                    // insertPrograms(encodedUrl,programId,program,uni_id,subject_id,subject,sharedFileDetails,podUrl,fileName){
-                    let sharedFileDetails = doc;
+                   // let sharedFileDetails = doc;
                     let universityData = con.getData();
-                    //insert to db
-                    //const {u_id,subject_id,program_id} = useParams();
+                    console.log('checkBoxObj',checkBoxObj);
+                    
+                    let sharedData = [];
+                  //  arra = Object.keys(checkBoxObj);
+
+                    const sharedFileDetails = Object.keys(checkBoxObj).forEach(function(key){
+                    
+                      sharedData.push(key.substring(0,key.lastIndexOf(":")));
+                    });
+                    
+                    
+                    console.log('sharedDetails',sharedData);
                     
                     const encodedUrl = encodeURI(podUrl);
-                    console.log('sharedFileDetails ',JSON.stringify(sharedFileDetails));
+                    console.log('sharedFileDetails ',JSON.stringify(sharedData));
                     console.log('ene',encodedUrl);
                     let fileName = url.substring(url.lastIndexOf("/") + 1);
                     let program = universityData[uni_id]["subjects"][subject_id].name;
                     let subject = universityData[uni_id]["subjects"][subject_id].name;
-
-                    const { data,status} = await con.insertPrograms(encodedUrl,
-                      program_id,program,uni_id,subject_id,subject,JSON.stringify(sharedFileDetails),podUrl,fileName);
+                  
+                      const { data,status} = await con.insertPrograms(encodedUrl,
+                      program_id,program,uni_id,subject_id,subject,JSON.stringify(sharedData),podUrl,fileName);
                     
                     
                       if(status===200){
