@@ -457,7 +457,7 @@ const ShareFiles_Page = (props) => {
              <SuccessModal
               show={successModalShow}
               onHide={()=>{
-                history.push('/course_detail/'+podUrl);
+                history.push('/course_detail');
                 setSuccessModalShow(false);}}
               />
           </div>

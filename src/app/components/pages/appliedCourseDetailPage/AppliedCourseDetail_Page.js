@@ -3,29 +3,58 @@ import { useParams } from 'react-router-dom';
 //import {useEasybase} from 'easybase-react';
 import {useEffect} from 'react';
 import axios from 'axios';
-import Table from 'react-bootstrap/Table';
 import Connection from '../../../services/Connection';
-
+import {
+  Button,
+  Table,
+  Modal,
+  Form,
+  InputGroup,
+  FormControl
+} from "react-bootstrap";
 const endpoint = "https://jsonbox.io/box_e99491b289197c9b0829";
 const AppliedCourseDetail_Page = () => {
   const uni_id = 'u1';
-  const { podurl } = useParams();
+  //const { podurl } = useParams();
   const [programList,setProgramList] = useState([]);
-
+  const [modalShow,setModalShow] = useState(true);
+  const [inputPodUrl,setinputPodUrl] = useState();
+  const con = new Connection();
   //const { Frame, configureFrame, sync } = useEasybase();
-const fetchPrograms = async() =>{
-  var con = new Connection();
-  const { data,status} = await con.fetchprograms();
-  if(status === 200){
-    console.log(data);
-    setProgramList(data);
-  }
+
+ 
+function SuccessModal(props) {
+  return (
+    <Modal
+      {...props}
+      size="lg"
+      centered
+    >
+      <Modal.Body>
+     
+        <p>Pease enter your inrupt POD URL to view apllied program details.If you are not registered with inrupt yet, please <a href="https://inrupt.net/register" target="_blank">click here</a>. </p>
+        <InputGroup>
+          <FormControl
+            placeholder="please enter your POD URL eg: https://pwc-solid.inrupt.net/"
+            aria-label="pod url"
+            value={inputPodUrl}
+            onChange={(e) => setinputPodUrl(e.target.value)}
+            type="text"
+          />
+        </InputGroup>
+      </Modal.Body>
+      <Modal.Footer className="model-no-border">
+      
+        <Button className="btn-defaut" onClick={props.onSubmit}>
+          OK
+        </Button>
+        <Button className="btn-defaut" onClick={props.onHide}>
+          Home
+        </Button>
+      </Modal.Footer>
+    </Modal>
+  );
 }
-  useEffect(() => {
-    fetchPrograms();
-  }, []);
- 
- 
   
     return (
      
@@ -52,6 +81,22 @@ const fetchPrograms = async() =>{
       )}
        </tbody>
        </Table>
+
+       <SuccessModal
+              show={modalShow}
+              onSubmit={
+                async()=>{
+                  const { data,status} = await con.fetchprograms(inputPodUrl);
+                  if(status === 200){
+                    console.log(data);
+                    setModalShow(false);
+                    setProgramList(data);
+                  }
+                }
+              }
+              onHide={()=>{
+                setModalShow(false);}}
+              />
     </div>
     )
 }
