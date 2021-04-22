@@ -56,6 +56,7 @@ function EnterPodUrlModal(props) {
             type="text"
           />
         </InputGroup>
+        <small>We never store your login information inside our platform</small>
       </Modal.Body>
       <Modal.Footer>
         <Button onClick={onSubmit} className="btn-defaut">Login to your POD now</Button>
