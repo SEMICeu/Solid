@@ -57,37 +57,37 @@
   padding-bottom: 50px !important;
 }
 .pl-25 {
-  padding-left: 25px;
+  padding-left: 25px !important;
 }
 .pl-40 {
-  padding-left: 40px;
+  padding-left: 40px !important;
 }
 .pr-25 {
-  padding-right: 25px;
+  padding-right: 25px !important;
 }
 .mt-15 {
-  margin-top: 15px;
+  margin-top: 15px !important;
 }
 .mt-30 {
-  margin-top: 30px;
+  margin-top: 30px !important;
 }
 .mt-80 {
-  margin-top: 80px;
+  margin-top: 80px !important;
 }
 .mr-15 {
-  margin-right: 15px;
+  margin-right: 15px !important;
 }
 .mb-0 {
-  margin-bottom: 0px;
+  margin-bottom: 0px !important;
 }
 .mb-30 {
-  margin-bottom: 30px;
+  margin-bottom: 30px !important;
 }
 .mb-80 {
-  margin-bottom: 80px;
+  margin-bottom: 80px !important;
 }
 .mb-120 {
-  margin-bottom: 120px;
+  margin-bottom: 120px !important;
 }
 /* OTHER */
 .no-br {
