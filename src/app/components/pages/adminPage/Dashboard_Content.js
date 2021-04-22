@@ -11,7 +11,7 @@ import Spinner from "../../pageHelper/Spinner/Spinner"
 
 function format_date(txt) {
     let date = new Date(txt);
-    return (date.getHours() + ":" + date.getMinutes() + " " + date.getDate() + "/" + (date.getMonth() + 1) + "/" + date.getFullYear())
+    return (date.getHours() + ":" + (date.getMinutes()<10?'0':'') + date.getMinutes() + " " + date.getDate() + "/" + (date.getMonth() + 1) + "/" + date.getFullYear())
 }
 
 
@@ -204,7 +204,7 @@ const Dashboard_Content = ({ user }) => {
                                     <td>
                                         <button type="button" className="btn btn-warning pt-3 pr-25 pb-3 pl-25 text-center" onClick={() => { set_show_modal(true); set_selected_application(ele) }}>
                                             View Application
-                            </button>
+                                        </button>
                                     </td>
                                 </tr>
                             )}

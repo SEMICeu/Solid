@@ -224,6 +224,7 @@ const ShareFiles_Page = (props) => {
   };
   function OpenFileModal(props) {
     const onSubmit = () => {
+      setLoadingModal(true)
       Object.keys(checkBoxObj).forEach(function (key, value) {
         if (checkBoxObj[key] === false) {
           delete checkBoxObj[key];
@@ -451,7 +452,7 @@ const ShareFiles_Page = (props) => {
                 console.log('ene', encodedUrl);
                 let fileName = url.substring(url.lastIndexOf("/") + 1);
                 let program = universityData[uni_id]["subjects"][subject_id].name;
-                let subject = universityData[uni_id]["subjects"][subject_id].name;
+                let subject = universityData[uni_id]["subjects"][subject_id].programs[program_id].name;
 
                 const { data, status } = await con.insertPrograms(encodedUrl,
                   program_id, program, uni_id, subject_id, subject, JSON.stringify(sharedData), podUrl, fileName);
