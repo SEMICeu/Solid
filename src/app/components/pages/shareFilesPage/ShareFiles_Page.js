@@ -4,24 +4,9 @@ import { useSession } from "@inrupt/solid-ui-react";
 import { useHistory } from "react-router-dom";
 import Spinner from "../../pageHelper/Spinner/Spinner"
 import Check_Mark from "../../pageHelper/checkmark/Check_Mark"
-import {
-  Button,
-  Table,
-  Modal,
-  Form,
-} from "react-bootstrap";
-import {
-  getDefaultSession,
-  handleIncomingRedirect,
-} from "@inrupt/solid-client-authn-browser";
-import {
-  getSolidDataset,
-  getThing,
-  getUrlAll,
-  getContainedResourceUrlAll,
-  getSourceUrl,
-  getFile,
-} from "@inrupt/solid-client";
+import {Button,Table,Modal,Form} from "react-bootstrap";
+import {getDefaultSession,handleIncomingRedirect} from "@inrupt/solid-client-authn-browser";
+import {getSolidDataset,getThing,getUrlAll,getContainedResourceUrlAll,getSourceUrl,getFile} from "@inrupt/solid-client";
 import Connection from '../../../services/Connection';
 
 const $rdf = require("rdflib");
