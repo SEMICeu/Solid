@@ -12,7 +12,7 @@ import {
   InputGroup,
   FormControl
 } from "react-bootstrap";
-const endpoint = "https://jsonbox.io/box_e99491b289197c9b0829";
+
 const AppliedCourseDetail_Page = () => {
   const uni_id = 'u1';
   //const { podurl } = useParams();

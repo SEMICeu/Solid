@@ -58,7 +58,8 @@ const ShareFiles_Page = (props) => {
       let content = modified_doc[id].content;
       let tree = modified_doc[id].tree;
       for (let index in content) {
-        const content_key = content[index].name + ':' + content[index].value + ':' + index;
+        const content_key = id+':name:'+modified_doc[id].name+':content:key:'+index+':name:'+ content[index].name + ":value:" + content[index].value;
+        //const content_key = content[index].name + ':' + content[index].value + ':' + index;
         if (!checkboxIndexs.has(content_key)) {
           checkboxIndexs.add(content_key);
         }
@@ -67,7 +68,9 @@ const ShareFiles_Page = (props) => {
 
       for (let key in tree) {
         for (let i = 0; i < tree[key].length; i++) {
-          const tree_key = tree[key][i].name + ':' + tree[key][i].value + ':' + i;
+          const tree_key = id+':name:'+modified_doc[id].name+':tree:tree_key:'+key+':tree_tree_key'+i+':name:'+ tree[key][i].name + ":value:" + tree[key][i].value;
+                               
+          //const tree_key = tree[key][i].name + ':' + tree[key][i].value + ':' + i;
           if (!checkboxIndexs.has(tree_key)) {
             checkboxIndexs.add(tree_key);
           }
@@ -86,6 +89,7 @@ const ShareFiles_Page = (props) => {
     }
     setCheckBoxObj({ ...checkBoxObj, ...mergeObj });
     setSelectAllcheck(!selectAllcheck);
+    console.log('checkBoxObj',checkBoxObj);
 
   }
   const handleCheckChange = (id) => {
@@ -93,6 +97,7 @@ const ShareFiles_Page = (props) => {
   };
 
   const renderPage = (modified_doc) => {
+    console.log('modified_doc',modified_doc);
     return Object.keys(modified_doc).map((key) => {
       return (
         <div key={key}>
@@ -127,12 +132,12 @@ const ShareFiles_Page = (props) => {
                                 defaultValue="true"
                                 onChange={() => {
                                   handleCheckChange(
-                                    treName + ":" + treVal + ":" + index
+                                    key+':name:'+modified_doc[key].name+':tree:tree_key:'+tree_key+':tree_tree_key'+tree_tree_key+':name:'+ treName + ":value:" + treVal
                                   );
                                 }}
                                 checked={
                                   checkBoxObj[
-                                  treName + ":" + treVal + ":" + index
+                                    key+':name:'+modified_doc[key].name+':tree:tree_key:'+tree_key+':tree_tree_key'+tree_tree_key+':name:'+ treName + ":value:" + treVal
                                   ]
                                 }
                               />
@@ -187,12 +192,12 @@ const ShareFiles_Page = (props) => {
                             defaultValue="true"
                             onChange={() => {
                               handleCheckChange(
-                                contName + ":" + contVal + ":" + index
+                                key+':name:'+modified_doc[key].name+':content:key:'+content_key+':name:'+ contName + ":value:" + contVal
                               );
                             }}
                             checked={
                               checkBoxObj[
-                              contName + ":" + contVal + ":" + index
+                                key+':name:'+modified_doc[key].name+':content:key:'+content_key+':name:'+ contName + ":value:" + contVal
                               ]
                             }
                           />
@@ -224,11 +229,7 @@ const ShareFiles_Page = (props) => {
   };
   function OpenFileModal(props) {
     const onSubmit = () => {
-      Object.keys(checkBoxObj).forEach(function (key, value) {
-        if (checkBoxObj[key] === false) {
-          delete checkBoxObj[key];
-        }
-      });
+     
 
 
       props.onSubmit();
@@ -430,30 +431,49 @@ const ShareFiles_Page = (props) => {
               url={url}
               show={modalShow}
               onSubmit={async () => {
+                let deletedKeys = [];
 
+                Object.keys(doc).forEach(function (key) {
+                  console.log('');
+                });
+               // console.log('deletedKeys',deletedKeys);
+
+               Object.keys(checkBoxObj).forEach(function (key, value) {
+                if (checkBoxObj[key] === false) {
+                  deletedKeys.push(key);
+                 // delete checkBoxObj[key];
+                }
+              });
+                if(deletedKeys.length>0){
+                  deletedKeys.forEach(element => {
+                    console.log('element',element);
+                  });
+                }
                 // let sharedFileDetails = doc;
                 let universityData = con.getData();
-                console.log('checkBoxObj', checkBoxObj);
+               // console.log('checkBoxObj', doc);
 
                 let sharedData = [];
                 //  arra = Object.keys(checkBoxObj);
 
-                const sharedFileDetails = Object.keys(checkBoxObj).forEach(function (key) {
-
-                  sharedData.push(key.substring(0, key.lastIndexOf(":")));
+                Object.keys(checkBoxObj).forEach(function (key) {
+                  sharedData.push(key);
                 });
+                var mergeObj = {};
+                const contentArr = [];
+               
+               // console.log('mergeObj',mergeObj);
 
-
-                console.log('sharedDetails', sharedData);
+              //  console.log('sharedDetails', sharedData);
 
                 const encodedUrl = encodeURI(podUrl);
-                console.log('sharedFileDetails ', JSON.stringify(sharedData));
-                console.log('ene', encodedUrl);
+                //console.log('sharedFileDetails ', JSON.stringify(sharedData));
+               // console.log('ene', encodedUrl);
                 let fileName = url.substring(url.lastIndexOf("/") + 1);
                 let program = universityData[uni_id]["subjects"][subject_id].name;
                 let subject = universityData[uni_id]["subjects"][subject_id].name;
 
-                const { data, status } = await con.insertPrograms(encodedUrl,
+              /*  const { data, status } = await con.insertPrograms(encodedUrl,
                   program_id, program, uni_id, subject_id, subject, JSON.stringify(sharedData), podUrl, fileName);
 
 
@@ -465,7 +485,7 @@ const ShareFiles_Page = (props) => {
                 } else {
                   console.log('error while inserting db');
                 }
-
+*/
               }}
               onHide={() => { setModalShow(false); setLoadingModal(true); }}
             />
