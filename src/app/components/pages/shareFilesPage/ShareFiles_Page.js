@@ -48,6 +48,62 @@ const ShareFiles_Page = () => {
       console.log("Error ", ex);
     });
 
+    const selectAll = (modified_doc) => {
+      let checkboxIndexs = new Set();
+      for (let id in modified_doc) {
+        let content = modified_doc[id].content;
+        let tree = modified_doc[id].tree;
+        for (let index in content) {
+          const content_key =
+            id +
+            ":" +
+            modified_doc[id].name +
+            ":content:" +
+            index +
+            ":name:" +
+            content[index].name +
+            ":value:" +
+            content[index].value;
+          //const content_key = content[index].name + ':' + content[index].value + ':' + index;
+          if (!checkboxIndexs.has(content_key)) {
+            checkboxIndexs.add(content_key);
+          }
+        }
+  
+        for (let key in tree) {
+          for (let i = 0; i < tree[key].length; i++) {
+            const tree_key =
+              id +
+              ":" +
+              modified_doc[id].name +
+              ":tree:" +
+              key +
+              ":" +
+              i +
+              ":name:" +
+              tree[key][i].name +
+              ":value:" +
+              tree[key][i].value;
+  
+            if (!checkboxIndexs.has(tree_key)) {
+              checkboxIndexs.add(tree_key);
+            }
+          }
+        }
+      }
+      var checkboxArray = Array.from(checkboxIndexs);
+      var mergeObj = {};
+      for (let val in checkboxArray) {
+        let element = checkboxArray[val];
+        let obj = {
+          [element]: !selectAllcheck,
+        };
+        mergeObj = { ...mergeObj, ...obj };
+      }
+      setCheckBoxObj({ ...checkBoxObj, ...mergeObj });
+      setSelectAllcheck(!selectAllcheck);
+    };
+
   const shareFile = async (url) => {
     setLoadingModal(true);
     setModalShow(true);
@@ -69,13 +125,12 @@ const ShareFiles_Page = () => {
       );
       let formatter = new Turtle_Formatter();
       let modified_doc = formatter.generate_doc(xml);
-      //console.log("modified_doc", modified_doc);
 
       setDoc(modified_doc);
       setLoadingModal(false);
-      // console.log('checkBoxObj',checkBoxObj);
+      selectAll(modified_doc);
     } catch (e) {
-      console.log("e", e);
+      console.log("shareFile Exception", e);
     }
   };
 
@@ -97,7 +152,7 @@ const ShareFiles_Page = () => {
       </tr>
     );
   });
-  function clone(obj) {
+  const clone = (obj) => {
     var copy;
 
     // Handle the 3 simple types, and null or undefined
@@ -134,8 +189,7 @@ const ShareFiles_Page = () => {
   useEffect(() => {
     if (!session || !session.info.isLoggedIn) return;
     (async () => {
-      console.log('webId',webId);
-      const profileDataset = await getSolidDataset(session.info.webId, {
+      const profileDataset = await getSolidDataset(webId, {
         fetch: session.fetch,
       });
       const profileThing = getThing(profileDataset, session.info.webId);
@@ -189,6 +243,7 @@ const ShareFiles_Page = () => {
               setLoadingModal={setLoadingModal}
               selectAllcheck={selectAllcheck}
               setSelectAllcheck={setSelectAllcheck}
+              selectAll = {selectAll}
               onSubmit={async () => {
                 let deletedKeys = [];
                 let copyDoc = clone(doc);
@@ -198,18 +253,34 @@ const ShareFiles_Page = () => {
                   deletedKeys.push(key);
                 }
               });
-             
+              try{
                 if(deletedKeys.length>0){
                   deletedKeys.forEach(element => {
                     let myData = element.split(':');
                     if(myData.includes('content')){
-                      copyDoc[myData[0]][myData[3]].splice(myData[5],1);
+                     
+                     delete copyDoc[myData[0]][myData[2]][myData[3]].name;
+                     delete copyDoc[myData[0]][myData[2]][myData[3]].value;
+                     if(copyDoc[myData[0]][myData[2]][myData[3]].href !== undefined){
+                      delete copyDoc[myData[0]][myData[2]][myData[3]].href;
+                     }
+                     
                     }
                     if(myData.includes('tree')){
-                      copyDoc[myData[0]][myData[3]][myData[5]].splice(myData[7],1);
+                      
+                      delete  copyDoc[myData[0]][myData[2]][myData[3]][myData[4]].name;
+                      delete  copyDoc[myData[0]][myData[2]][myData[3]][myData[4]].value;
+                      if(copyDoc[myData[0]][myData[2]][myData[3]][myData[4]].href !== undefined){
+                        delete copyDoc[myData[0]][myData[2]][myData[3]][myData[4]].href;
+                       }
                     }
                   });
                 }
+              }catch(e){
+                console.log('delete key Error',e);
+              }
+
+                setModalShow(false);
           
                 let universityData = con.getData();               
 
@@ -217,7 +288,6 @@ const ShareFiles_Page = () => {
                 let fileName = url.substring(url.lastIndexOf("/") + 1);
                 let program = universityData[uni_id]["subjects"][subject_id].name;
                 let subject = universityData[uni_id]["subjects"][subject_id].programs[program_id].name;
-
                 const { status } = await con.insertPrograms(encodedUrl,
                   program_id, program, uni_id, subject_id, subject, JSON.stringify(copyDoc), podUrl, fileName);
 
@@ -239,11 +309,13 @@ const ShareFiles_Page = () => {
             <SuccessModal
               show={successModalShow}
               onHide={()=>{
+                setCheckBoxObj({});
+                setSelectAllcheck(false);
+                setSuccessModalShow(false);
                 history.push('/course_detail');
-                setSuccessModalShow(false);}}
+              }}
               />
           </div>
-
       }
     </>
   );

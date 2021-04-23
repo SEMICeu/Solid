@@ -4,15 +4,7 @@ import { Session } from "@inrupt/solid-client-authn-browser";
 import Connection from '../../../services/Connection';
 import { Button, Table, Modal, Form, InputGroup, FormControl} from "react-bootstrap";
 import { getDefaultSession, handleIncomingRedirect} from "@inrupt/solid-client-authn-browser";
-import {
-  getSolidDataset,
-  getThing,
-  getUrlAll,
-  getContainedResourceUrlAll,
-  getSourceUrl,
-  getFile,
-} from "@inrupt/solid-client";
-import Spinner from "../../pageHelper/Spinner/Spinner"
+import LoginModal from '../../pageHelper/Modal/LoginModal';
 
 const session = new Session();
 
@@ -52,7 +44,11 @@ const AppliedCourseDetail_Page = () => {
 
   let load_application = async () =>{
     let con = new Connection();
-    let programs = await con.fetchprograms(session.info.webId.replace("profile/card#me",""))
+   
+    let programs = await con.fetchprograms(session.info.webId.replace("profile/card#me",""));
+    programs.forEach(element => {
+      console.log('ss',JSON.parse(element.sharedFileDetails));
+    });
     setProgramList(programs)
   }
 
@@ -77,53 +73,7 @@ const AppliedCourseDetail_Page = () => {
     .catch((ex) => {
       console.log("Error ", ex);
     });
-
-  //const { podurl } = useParams();
-  //const { Frame, configureFrame, sync } = useEasybase();
-
  
-function LoginModal(props) {
-  return (
-    <Modal
-      {...props}
-      size="lg"
-      centered
-    >
-      {
-        (bLoading) ?
-        <>
-          <Modal.Body>   
-            <Spinner />
-          </Modal.Body>
-        </>
-        :
-        <>
-          <Modal.Body>     
-            <p>Pease enter your inrupt POD URL to access application you applied before.</p>
-            <InputGroup>
-              <FormControl
-                placeholder="please enter your POD URL eg: https://pwc-solid.inrupt.net/"
-                aria-label="pod url"
-                value={inputPodUrl}
-                onChange={(e) => setinputPodUrl(e.target.value)}
-                type="text"
-              />
-            </InputGroup>
-            <small>We never store your login information inside our platform</small>
-          </Modal.Body>
-          <Modal.Footer className="model-no-border">          
-            <Button className="btn-defaut" onClick={props.onSubmit}>
-              Log in
-            </Button>
-            <Button className="btn-warning" onClick={props.onHide}>
-              Close
-            </Button>
-          </Modal.Footer>
-        </>
-      }
-    </Modal>
-  );
-}
 
 
 function ViewApplicationPreview(props) {
@@ -156,6 +106,7 @@ function ViewApplicationPreview(props) {
                                   <Table hover>
                                       <tbody>
                                           {(value.tree) ? Object.entries(value.tree).map(([t_key, t_value], t_i) =>
+                                          (t_value)?
                                               <tr key={t_key}>
                                                   <td>{t_key}</td>
                                                   <td>
@@ -176,6 +127,7 @@ function ViewApplicationPreview(props) {
                                                       </Table>
                                                   </td>
                                               </tr>
+                                              :''
                                           ) :
                                               <></>
                                           }
@@ -243,15 +195,10 @@ function ViewApplicationPreview(props) {
 
         <LoginModal
                 show={modalShow}
+                bLoading={bLoading}
+                inputPodUrl={inputPodUrl}
+                setinputPodUrl={setinputPodUrl}
                 onSubmit={
-                  // async()=>{
-                  //   const { data,status} = await con.fetchprograms(inputPodUrl);
-                  //   if(status === 200){
-                  //     console.log(data);
-                  //     setModalShow(false);
-                  //     setProgramList(data);
-                  //   }
-                  // }
                   (() => {
                     if (isValidURL(inputPodUrl)) {
                       login(inputPodUrl);

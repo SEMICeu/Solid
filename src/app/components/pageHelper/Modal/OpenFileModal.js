@@ -13,61 +13,7 @@ const OpenFileModal = (props) => {
     selectAllcheck,
     setSelectAllcheck
  } = props;
-  const selectAll = (modified_doc) => {
-    let checkboxIndexs = new Set();
-    for (let id in modified_doc) {
-      let content = modified_doc[id].content;
-      let tree = modified_doc[id].tree;
-      for (let index in content) {
-        const content_key =
-          id +
-          ":name:" +
-          modified_doc[id].name +
-          ":content:key:" +
-          index +
-          ":name:" +
-          content[index].name +
-          ":value:" +
-          content[index].value;
-        //const content_key = content[index].name + ':' + content[index].value + ':' + index;
-        if (!checkboxIndexs.has(content_key)) {
-          checkboxIndexs.add(content_key);
-        }
-      }
-
-      for (let key in tree) {
-        for (let i = 0; i < tree[key].length; i++) {
-          const tree_key =
-            id +
-            ":name:" +
-            modified_doc[id].name +
-            ":tree:tree_key:" +
-            key +
-            ":tree_tree_key:" +
-            i +
-            ":name:" +
-            tree[key][i].name +
-            ":value:" +
-            tree[key][i].value;
-
-          if (!checkboxIndexs.has(tree_key)) {
-            checkboxIndexs.add(tree_key);
-          }
-        }
-      }
-    }
-    var checkboxArray = Array.from(checkboxIndexs);
-    var mergeObj = {};
-    for (let val in checkboxArray) {
-      let element = checkboxArray[val];
-      let obj = {
-        [element]: !selectAllcheck,
-      };
-      mergeObj = { ...mergeObj, ...obj };
-    }
-    setCheckBoxObj({ ...checkBoxObj, ...mergeObj });
-    setSelectAllcheck(!selectAllcheck);
-  };
+  
 
   const handleCheckChange = (id) => {
     setCheckBoxObj({ ...checkBoxObj, ...{ [id]: !checkBoxObj[id] } });
@@ -144,11 +90,11 @@ const OpenFileModal = (props) => {
                                           onChange={() => {
                                             handleCheckChange(
                                               key +
-                                                ":name:" +
+                                                ":" +
                                                 modified_doc[key].name +
-                                                ":tree:tree_key:" +
+                                                ":tree:" +
                                                 tree_key +
-                                                ":tree_tree_key:" +
+                                                ":" +
                                                 tree_tree_key +
                                                 ":name:" +
                                                 treName +
@@ -159,11 +105,11 @@ const OpenFileModal = (props) => {
                                           checked={
                                             checkBoxObj[
                                               key +
-                                                ":name:" +
+                                                ":" +
                                                 modified_doc[key].name +
-                                                ":tree:tree_key:" +
+                                                ":tree:" +
                                                 tree_key +
-                                                ":tree_tree_key:" +
+                                                ":" +
                                                 tree_tree_key +
                                                 ":name:" +
                                                 treName +
@@ -176,7 +122,6 @@ const OpenFileModal = (props) => {
                                     </td>
                                     {treName !== "" && (
                                       <td
-                                        class="customWidth"
                                         key={treName + ":" + treVal + ":name"}
                                       >
                                         {treName}
@@ -235,9 +180,9 @@ const OpenFileModal = (props) => {
                                   onChange={() => {
                                     handleCheckChange(
                                       key +
-                                        ":name:" +
+                                        ":" +
                                         modified_doc[key].name +
-                                        ":content:key:" +
+                                        ":content:" +
                                         content_key +
                                         ":name:" +
                                         contName +
@@ -248,9 +193,9 @@ const OpenFileModal = (props) => {
                                   checked={
                                     checkBoxObj[
                                       key +
-                                        ":name:" +
+                                        ":" +
                                         modified_doc[key].name +
-                                        ":content:key:" +
+                                        ":content:" +
                                         content_key +
                                         ":name:" +
                                         contName +
@@ -263,7 +208,6 @@ const OpenFileModal = (props) => {
                             </td>
                             {contName !== "" && (
                               <td
-                                class="customWidth"
                                 key={contName + ":" + contVal + ":" + index}
                               >
                                 {contName}
@@ -286,6 +230,7 @@ const OpenFileModal = (props) => {
       );
     });
   };
+  //props.selectAll(doc);
   return (
     <Modal
       {...props}
@@ -306,7 +251,7 @@ const OpenFileModal = (props) => {
                 type="checkbox"
                 label="Select All Data"
                 onChange={() => {
-                  selectAll(doc);
+                  props.selectAll(doc);
                 }}
                 checked={selectAllcheck}
               />
