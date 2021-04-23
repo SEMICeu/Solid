@@ -125,12 +125,12 @@
             "subtitle": "Full time,  Part time",
             "courses": [
               {
-                "Heading": "What is Accounting and Finance, BA Hons",
+                "Heading": "What is Finance and Investment Banking (Extended), BSc Hons",
                 "Body": "The modules on our accounting and finance degree including..",
                 "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
               },
               {
-                "Heading": "What is Accounting and Finance, BA Hons",
+                "Heading": "What is Finance and Investment Banking (Extended), BSc Hons",
                 "Body": "The modules on our accounting and finance degree including..",
                 "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
               }
@@ -158,7 +158,7 @@
 
         "programs": {
           "p5": {
-            "name": "Accounting and Finance (Extended), BA Hons",
+            "name": "Art and Design (Extended), BA Hons",
             "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
             "subtitle": "Full time,  Part time",
             "courses": [
@@ -197,7 +197,7 @@
         "programs": {
           "p6": {
             "name": "Accounting and Finance (Extended), BA Hons",
-            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+            "description": "Our Agriculture Sciences degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
             "subtitle": "Full time",
             "courses": [
               {
@@ -266,11 +266,11 @@
       "s5": {
         "name": "Biological Sciences",
         "banner": "accounting",
-        "course-page-heading": "What is Agriculture and Science?",
-        "course-page-content": "Agriculture and Science is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
+        "course-page-heading": "What is Biological Sciences?",
+        "course-page-content": "Biological Sciences is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
         "programs": {
           "p6": {
-            "name": "Accounting and Finance (Extended), BA Hons",
+            "name": "Biological Sciences (Extended), BSC Hons",
             "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
             "subtitle": "Full time",
             "courses": [
@@ -303,11 +303,11 @@
       "s6": {
         "name": "Film and photography",
         "banner": "accounting",
-        "course-page-heading": "What is Agriculture and Science?",
-        "course-page-content": "Agriculture and Science is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
+        "course-page-heading": "What is Film and photography?",
+        "course-page-content": "Film and photography is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
         "programs": {
           "p6": {
-            "name": "Accounting and Finance (Extended), BA Hons",
+            "name": "Film and photography (Extended), BA Hons",
             "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
             "subtitle": "Full time",
             "courses": [
