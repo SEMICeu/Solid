@@ -2,12 +2,13 @@ import React, { useState } from "react";
 import { Tabs, Tab } from "react-bootstrap";
 import { useParams } from "react-router-dom";
 import Connection from '../../../services/Connection';
-import axios from "axios";
-import { Modal, Button, InputGroup, FormControl } from "react-bootstrap";
 import { Session } from "@inrupt/solid-client-authn-browser";
-import NOT_FOUND from "../../pageHelper/notfound/NOT_FOUND"
+import NOT_FOUND from "../../pageHelper/notfound/NOT_FOUND";
+import EnterPodUrlModal from '../../pageHelper/Modal/EnterPodUrlModal';
 
 const session = new Session();
+const con = new Connection();
+const hostUrl = con.gethostUrl();
 
 function isValidURL(string) {
   var res = string.match(
@@ -21,61 +22,19 @@ async function login(url,u_id,subject_id,program_id) {
   if (!session.info.isLoggedIn) {
     await session.login({
       oidcIssuer: url,
-      redirectUrl: "http://localhost:3000/shared_details?uni_id="+u_id+'&subject_id='+subject_id+'&program_id='+program_id,
+      redirectUrl: hostUrl+"/shared_details?uni_id="+u_id+'&subject_id='+subject_id+'&program_id='+program_id,
     });
   }
 }
-function EnterPodUrlModal(props) {
-  const [inputPodUrl, setinputPodUrl] = useState("");
-  const onSubmit = () => {
-    props.onSubmitUrl(inputPodUrl);
-    //  setinputPodUrl("");
-  };
-  return (
-    <Modal
-      {...props}
-      size="lg"
-      aria-labelledby="contained-modal-Enter-user-pod-url"
-      centered
-    >
-      <Modal.Header>
-        <Modal.Title id="contained-modal-Enter-user-pod-url">
-          Apply now
-        </Modal.Title>
-      </Modal.Header>
-      <Modal.Body>
-        <p>If you are a UK or EU student and want to study full-time then you apply through the Universities and Colleges Admission Service (UCAS).</p>
-        <p>Pease enter your inrupt POD URL to login to your inrupt account. If you are not registered with inrupt yet, please <a href="https://inrupt.net/register" target="_blank">click here</a>. </p>
-        <InputGroup>
-          <FormControl
-            placeholder="please enter your POD URL eg: https://pwc-solid.inrupt.net/"
-            aria-label="pod url"
-            value={inputPodUrl}
-            onChange={(e) => setinputPodUrl(e.target.value)}
-            type="text"
-          />
-        </InputGroup>
-        <small>We never store your login information inside our platform</small>
-      </Modal.Body>
-      <Modal.Footer>
-        <Button onClick={onSubmit} className="btn-defaut">Login to your POD now</Button>
-        <Button className="btn-warning" onClick={props.onHide}>
-          Close
-        </Button>
-      </Modal.Footer>
-    </Modal>
-  );
-}
+
 const Program_Page = () => {
-
-
   const [key, setKey] = useState("home");
   const { subject_id } = useParams();
   const { program_id } = useParams();
   const { uni_id } = useParams();
   const [modalShow, setModalShow] = React.useState(false);
 
-  var con = new Connection();
+  
   var data = con.getData();
 
   if (!data[uni_id] ||

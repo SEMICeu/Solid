@@ -20,6 +20,9 @@ export default class Connection {
     getData(){
         return data;
     }
+    gethostUrl(){
+        return "http://localhost:3000";
+    }
 
     async getUniUser(user_id){
         let user = {};

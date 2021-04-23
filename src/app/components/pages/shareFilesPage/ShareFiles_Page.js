@@ -64,7 +64,6 @@ const ShareFiles_Page = () => {
             content[index].name +
             ":value:" +
             content[index].value;
-          //const content_key = content[index].name + ':' + content[index].value + ':' + index;
           if (!checkboxIndexs.has(content_key)) {
             checkboxIndexs.add(content_key);
           }
@@ -111,8 +110,6 @@ const ShareFiles_Page = () => {
     setUrl(url);
     try {
       var datas = await getFile(url, { fetch: session.fetch });
-      // const text = datas
-      //console.log('datas',datas);
       let text = await datas.text();
       let doc = $rdf.sym(url);
       let store = $rdf.graph();

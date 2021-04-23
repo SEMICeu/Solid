@@ -46,9 +46,6 @@ const AppliedCourseDetail_Page = () => {
     let con = new Connection();
    
     let programs = await con.fetchprograms(session.info.webId.replace("profile/card#me",""));
-    programs.forEach(element => {
-      console.log('ss',JSON.parse(element.sharedFileDetails));
-    });
     setProgramList(programs)
   }
 
@@ -77,7 +74,6 @@ const AppliedCourseDetail_Page = () => {
 
 
 function ViewApplicationPreview(props) {
-  // const [selected_application, set_selected_application] = useState({});
   if (!selected_application.sharedFileDetails) { return (<></>) }
   let application = JSON.parse(selected_application.sharedFileDetails);
 
