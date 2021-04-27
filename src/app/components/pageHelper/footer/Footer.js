@@ -9,7 +9,7 @@ const Footer = () => {
                 <div className="row">
                     <div className="col-md-4 col-sm-6">
                         <h6>European Commision’s Student Portal</h6>
-                        <span>This stie is managed by ABC company</span>
+                        <span>This site is managed by ABC company</span>
                     </div>
                     <div className="col-md-3 col-sm-6">
                         <a href="/">About Us</a>
