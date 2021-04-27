@@ -76,7 +76,7 @@ const Program_Page = () => {
 
         <button
           type="button"
-          className="btn btn-warning pt-3 pr-25 pb-3 pl-25 right-aligned"
+          className="btn btn-large btn-warning-round pt-3 pr-40 pb-3 pl-40 right-aligned"
           onClick={() => { setModalShow(true); }}
         >
           Apply Now
@@ -99,13 +99,6 @@ const Program_Page = () => {
           <br />
           perferendis doloribus asperiores repellat.
         </p>
-        <button
-          type="button"
-          className="btn btn-warning pt-3 pr-25 pb-3 pl-25 right-aligned"
-          onClick={() => { setModalShow(true); }}
-        >
-          Apply Now
-        </button>
       </div>
       <EnterPodUrlModal
         show={modalShow}

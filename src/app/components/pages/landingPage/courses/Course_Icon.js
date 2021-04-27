@@ -1,6 +1,4 @@
 import React from 'react'
-import Accounting from "../../../../../assets/images/subjects/Accounting.png"
-
     
 const Course_Icon = (props) => {
    
@@ -10,7 +8,7 @@ const Course_Icon = (props) => {
         return images;
       }
       
-      const images = importAll(require.context('../../../../../assets/images/subjects', false, /\.(png|jpe?g|svg)$/));
+    const images = importAll(require.context('../../../../../assets/images/subjects', false, /\.(png|jpe?g|svg)$/));
 
 
     const getImg = (param)=>{
