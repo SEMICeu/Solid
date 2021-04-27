@@ -92,7 +92,7 @@ export default class Turtle_Formatter {
     is_parse_type(sub_content){
         return (sub_content.attributes &&
             sub_content.attributes["rdf:parseType"] &&
-            sub_content.attributes["rdf:parseType"] == "Resource")
+            sub_content.attributes["rdf:parseType"] === "Resource")
     }
 
     // This function handles parse typed elements
