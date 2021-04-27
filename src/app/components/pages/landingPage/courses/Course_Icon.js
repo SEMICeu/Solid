@@ -1,7 +1,7 @@
 import React from 'react'
 import Accounting from "../../../../../assets/images/subjects/Accounting.png"
 import ArtAndDesign from "../../../../../assets/images/subjects/ArtAndDesign.png"
-import  AgricultureScience from "../../../../../assets/images/subjects/AgricultureScience.png"
+import AgricultureScience from "../../../../../assets/images/subjects/AgricultureScience.png"
 import AerospaceEngineering from "../../../../../assets/images/subjects/AerospaceEngineering.png"
 import BiologicalSciences from "../../../../../assets/images/subjects/BiologicalSciences.png"
 import FilmAndPhotography from "../../../../../assets/images/subjects/FilmAndPhotography.png"
@@ -11,15 +11,15 @@ const Course_Icon = (props) => {
       switch (param) {
         case "accounting":
           return Accounting;
-        case "Art and design":
+        case "ArtAndDesign":
           return ArtAndDesign;
-        case "Agriculture Science":
+        case "AgricultureScience":
           return AgricultureScience;
-        case "Aerospace engineering":
+        case "AerospaceEngineering":
           return AerospaceEngineering;
-        case "Biological sciences":
+        case "BiologicalSciences":
           return BiologicalSciences;
-        case "Film and photography":
+        case "FilmAndPhotography":
           return FilmAndPhotography;
         default:
           return Accounting;

@@ -4,7 +4,7 @@ import LANDING_PAGE from '../pages/landingPage/Landing_Page';
 import COURSE_PAGE from '../pages/coursesPage/Course_Page';
 import PROGRAM_PAGE from '../pages/programPage/Program_Page';
 import Banner from "../pageHelper/banner/Banner"
-import accounting  from "../../../assets/images/subjects/accounting.png"
+import Accounting from "../../../assets/images/subjects/Accounting.png"
 import program_banner  from "../../../assets/images/subjects/program_banner.jpg"
 import LMU_Munich_Landing from "../../../assets/images/LMU_Munich_Landing.jpg"
 import APPLIEDCOURSEDETAIL_PAGE from '../pages/appliedCourseDetailPage/AppliedCourseDetail_Page';
@@ -13,6 +13,8 @@ import SHAREFILE_PAGE from '../pages/shareFilesPage/ShareFiles_Page';
 import NOT_FOUND from "../pageHelper/notfound/NOT_FOUND"
 
 const Main = () => {  
+
+
     return (
         <>
             <BrowserRouter>
@@ -22,7 +24,7 @@ const Main = () => {
                         <LANDING_PAGE />
                     </Route>
                     <Route path="/c/:uni_id/:subject_id">
-                        <Banner backgroud={accounting} />
+                        <Banner backgroud={Accounting} />
                         <COURSE_PAGE />
                     </Route>
                     <Route path="/p/:uni_id/:subject_id/:program_id">
@@ -30,7 +32,7 @@ const Main = () => {
                         <PROGRAM_PAGE />
                     </Route>
                     <Route path="/course_detail">
-                        <Banner backgroud={accounting} />
+                        <Banner backgroud={Accounting} />
                         <APPLIEDCOURSEDETAIL_PAGE />
                     </Route>
                     <Route path="/admin">

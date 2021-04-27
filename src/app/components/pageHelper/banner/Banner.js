@@ -1,7 +1,13 @@
 import React from 'react'
 import { useParams } from 'react-router-dom';
 import Connection from '../../../services/Connection';
-import NOT_FOUND from "../notfound/NOT_FOUND"
+import NOT_FOUND from "../notfound/NOT_FOUND";
+import Accounting from "../../../../assets/images/subjects/Accounting.png"
+import ArtAndDesign from "../../../../assets/images/subjects/ArtAndDesign.png"
+import AgricultureScience from "../../../../assets/images/subjects/AgricultureScience.png"
+import AerospaceEngineering from "../../../../assets/images/subjects/AerospaceEngineering.png"
+import BiologicalSciences from "../../../../assets/images/subjects/BiologicalSciences.png"
+import FilmAndPhotography from "../../../../assets/images/subjects/FilmAndPhotography.png"
 // let s_banner_url = '';
 
 
@@ -10,9 +16,30 @@ const Banner = ({backgroud}) => {
     const { subject_id } = useParams();
     const { program_id } = useParams();
     const { email } = useParams();
+
+    
+    const getImage = (subject_id) => {
+        switch (subject_id) {
+          case "s1":
+            return Accounting;
+          case "s2":
+            return ArtAndDesign;
+          case "s3":
+            return AgricultureScience;
+          case "s4":
+            return AerospaceEngineering;
+          case "s5":
+            return BiologicalSciences;
+          case "s6":
+            return FilmAndPhotography;
+          default:
+            return Accounting;
+        }
+      };
+
     var banner_style = {
         width: "100%",
-        backgroundImage: "url(" + backgroud + ")"
+        backgroundImage: subject_id !== undefined ? "url(" + getImage(subject_id) + ")" : "url(" + Accounting + ")" 
     };
     
     var con = new Connection();
