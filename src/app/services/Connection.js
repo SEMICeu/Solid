@@ -13,7 +13,7 @@ import data from "../../assets/data/data.json"
 import login_data from "../../assets/data/login_data.json"
 import axios from 'axios';
 
-const endpoint = "https://jsonbox.io/box_e99491b289197c9b0829/user/";
+const endpoint = "https://jsonbox.io/box_e99491b289197c9b0829/test1/";
 export default class Connection {
     constructor(){ console.debug("initializing connection");}
 

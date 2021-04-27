@@ -51,28 +51,30 @@ const Program_Page = () => {
       <div className="content-block pb-20">
         <h3>What is {programPageDetails.name}?</h3>
         <p>
-          The modules on our {data[uni_id]["subjects"][subject_id].name} degree
-          include auditing, banking, taxation and strategic financial
-          management, so you'll gain the right skills and knowledge to
-          kick-start your career. Recent Greenwich accounting and finance
-          graduates have joined KPMG, Grant Thornton and Barclays Investment
-          Bank.
+        At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis 
+        praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias
+         excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui 
+         officia deserunt mollitia animi, id est laborum et dolorum fuga.
         </p>
         <p>
-          The course is accredited by professional accounting bodies, including
-          CIMA and ACCA. This means that if you successfully complete the
-          relevant modules, you'll receive exemption from the following:
+        Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est 
+         eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, 
+         omnis voluptas assumenda est, omnis dolor repellendus. 
         </p>
         <p className="pl-25">
-          ACCA: all foundation-level papers <br />
-          AIA: papers 1-12 of 16
-          <br />
-          CIMA: all certificate-level papers, plus 4 of 6 managerial-level
-          papers
-          <br />
-          CIPFA: 7 of 12 papers <br />
-          ICAEW: 7 of 15 professional qualification papers <br />
-          Institute of Financial Accountants (IFA): full exemption.
+        
+         
+          
+        aut perferendis doloribus asperiores 
+         repellat.
+        </p>
+        <p className="pl-25">
+        Tempor:ibus autem quibusdam et  <br/>
+        aut : officiis debitis aut rerum necessitatibus <br/>
+        saepe: eveniet ut et voluptates repudiandae <br/>
+        sint: et molestiae non recusandae. Itaque earum  <br/>
+        rerum: hic tenetur a sapiente delectus,<br/>
+        utaut: reiciendis voluptatibus maiores alias consequatur 
         </p>
 
         <button
@@ -85,19 +87,20 @@ const Program_Page = () => {
       </div>
       <div className="content-block pb-20">
         <h3>Entry requirements</h3>
+
         <p>
-          120 UCAS points from A-levels, including two at grade C. No more than
-          12 points should come from AS-levels.
+          Temporibus autem quibusdam et aut officiis debitis aut rerum
+          necessitatibus saepe eveniet ut et voluptates repudiandae sint et
           <br />
           <br />
-          GCSE mathematics at grade B / 5 or above and English language or
-          literature at grade C / 4 or above.
+          molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente
+          delectus, ut aut reiciendis
           <br />
           <br />
-          For more information, contact 0123 456 7891
+          voluptatibus maiores alias consequatur aut
           <br />
           <br />
-          You can also read our <a href="">admissions policy.</a>
+          perferendis doloribus asperiores repellat.
         </p>
         <button
           type="button"
@@ -126,7 +129,7 @@ const Program_Page = () => {
         >
           {Object.keys(courseDetails).map((key) => {
             return (
-              <Tab eventKey={courseDetails[key]} title={key}>
+              <Tab eventKey={key} title={key}>
                 {Object.keys(courseDetails[key]).map((year) => {
                   return (
                     <div>

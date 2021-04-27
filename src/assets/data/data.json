@@ -56,9 +56,9 @@
             ],
             "WhatWillYouStudy": {
               "Full Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>"
-              }
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
             }
           },
           "p2": {
@@ -79,15 +79,14 @@
             ],
             "WhatWillYouStudy": {
               "Full Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
-                "Year3": "Students are required to study"
-              },
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
               "Part Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "Students are required to study",
-                "Year3": "Students are required to study"
-              }
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
             }
           },
           "p3": {
@@ -108,15 +107,14 @@
             ],
             "WhatWillYouStudy": {
               "Full Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
-                "Year3": "Students are required to study"
-              },
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
               "Part Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "Students are required to study",
-                "Year3": "Students are required to study"
-              }
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
             }
           },
           "p4": {
@@ -137,15 +135,14 @@
             ],
             "WhatWillYouStudy": {
               "Full Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
-                "Year3": "Students are required to study"
-              },
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
               "Part Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "Students are required to study",
-                "Year3": "Students are required to study"
-              }
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
             }
           }
         }
@@ -157,34 +154,87 @@
         "course-page-content": "Art and Design is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
 
         "programs": {
-          "p5": {
-            "name": "Art and Design (Extended), BA Hons",
-            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+          "p1": {
+            "name": "Foundation Diploma in Art & Design",
+            "description": "Our art and design diploma provides sound knowledge in fashion desingning. Study in Europe for top career opportunities.",
             "subtitle": "Full time,  Part time",
             "courses": [
               {
-                "Heading": "What is Accounting and Finance, BA Hons",
-                "Body": "The modules on our accounting and finance degree including..",
+                "Heading": "What is Foundation Diploma in Art & Design",
+                "Body": "The modules on our Foundation Diploma in Art & Design diploma including..",
                 "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
               },
               {
-                "Heading": "What is Accounting and Finance, BA Hons",
-                "Body": "The modules on our accounting and finance degree including..",
+                "Heading": "What is Foundation Diploma in Art & Design",
+                "Body": "The modules on our accounting and finance diploma including..",
                 "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
               }
             ],
             "WhatWillYouStudy": {
               "Full Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
-                "Year3": "Students are required to study"
-                
-              },
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
               "Part Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "Students are required to study",
-                "Year3": "Students are required to study"
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p2": {
+            "name": "Diploma in Fashion Design",
+            "description": "Our fashion design diploma provides sound knowledge in fashion and desingning. Study in Europe for top career opportunities.",
+            "subtitle": "Full time,  Part time",
+            "courses": [
+              {
+                "Heading": "What is Diploma in Fashion Design",
+                "Body": "The modules on our Fashion Design diploma including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Diploma in Fashion Design",
+                "Body": "The modules on our Fashion Design diploma including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
               }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p3": {
+            "name": "Bachelor (Hons) in Fashion Design",
+            "description": "Our fashion design degree provides sound knowledge in fashion and desingning. Study in Europe for top career opportunities.",
+            "subtitle": "Full time,  Part time",
+            "courses": [
+              {
+                "Heading": "What is Bachelor (Hons) in Fashion Design",
+                "Body": "The modules on our  Bachelor (Hons) in Fashion Design including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Bachelor (Hons) in Fashion Design",
+                "Body": "The modules on our  Bachelor (Hons) in Fashion Design including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
             }
           }
         }
@@ -195,9 +245,9 @@
         "course-page-heading": "What is Agriculture and Science?",
         "course-page-content": "Agriculture and Science is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
         "programs": {
-          "p6": {
-            "name": "Accounting and Finance (Extended), BA Hons",
-            "description": "Our Agriculture Sciences degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+          "p1": {
+            "name": "Certificate in Agricultural Science",
+            "description": "Agricultural Science involves the study of the science and technology underlying the principles and practices of agriculture.",
             "subtitle": "Full time",
             "courses": [
               {
@@ -213,15 +263,126 @@
             ],
             "WhatWillYouStudy": {
               "Full Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
-                "Year3": "Students are required to study"
-              },
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
               "Part Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "Students are required to study",
-                "Year3": "Students are required to study"
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p2": {
+            "name": "Certified Expert in Agricultural Finance",
+            "description": " Participants will gain a broad perspective on the concept of agricultural finance and acquire the necessary skills to design feasible operations, products, and delivery channels.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
               }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p3": {
+            "name": "Forest Sciences",
+            "description": "The Forest Technology program trains students for the position of forest technician.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p5": {
+            "name": "Associate of Applied Science in Field Crops Technology",
+            "description": "The Field Crops option of the Agricultural Business Management Technology Program is designed to provide students with a common core of management skills and additional training related to field crops, weed, insect, and plant disease control.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p6": {
+            "name": "Agronomy",
+            "description": "The Agronomy Certificate is offered to help producers or aspiring agriculturalists learn skills and techniques that will help them become successful agriculturalists in the areas of crops and soils.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
             }
           }
         }
@@ -232,9 +393,9 @@
         "course-page-heading": "What is Aerospace engineering?",
         "course-page-content": "Aerospace engineering is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
         "programs": {
-          "p6": {
-            "name": "Accounting and Finance (Extended), BA Hons",
-            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+          "p1": {
+            "name": "Aerospace Engineering Techniques",
+            "description": "Our Aerospace Engineering Techniques degree provides sound knowledge in Aerospace Engineering. Study in Europe for top career opportunities.",
             "subtitle": "Full time",
             "courses": [
               {
@@ -250,15 +411,98 @@
             ],
             "WhatWillYouStudy": {
               "Full Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
-                "Year3": "Students are required to study"
-              },
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
               "Part Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "Students are required to study",
-                "Year3": "Students are required to study"
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p2": {
+            "name": "Specialist Diploma In Aircraft Maintenance and engineering",
+            "description": "Our Specialist Diploma In Aircraft Maintenance and engineering diploma provides sound knowledge in Aircraft Maintenance and engineering. Study in Europe for top career opportunities.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
               }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p3": {
+            "name": "Diploma In Aeronautical Engineering",
+            "description": "Our Aeronautical Engineering diploma provides sound knowledge in Aeronautical Engineering. Study in Europe for top career opportunities.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p4": {
+            "name": "Composites",
+            "description": "Join the high-tech world of composites! Employer demand is outpacing trained individuals. Hundreds of jobs are available, with more coming in the future.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
             }
           }
         }
@@ -269,9 +513,9 @@
         "course-page-heading": "What is Biological Sciences?",
         "course-page-content": "Biological Sciences is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
         "programs": {
-          "p6": {
-            "name": "Biological Sciences (Extended), BSC Hons",
-            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+          "p1": {
+            "name": "Associate of Science in Biology",
+            "description": "The AS-T in Biology provides a foundation in biology for students planning to transfer into a baccalaureate program in biology.",
             "subtitle": "Full time",
             "courses": [
               {
@@ -287,15 +531,154 @@
             ],
             "WhatWillYouStudy": {
               "Full Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
-                "Year3": "Students are required to study"
-              },
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
               "Part Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "Students are required to study",
-                "Year3": "Students are required to study"
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p2": {
+            "name": "Course in Neuroeducation and E-learning",
+            "description": "This course aims to offer teachers and staff of educational institutions knowledge and strategies to effectively face the change in the educational paradigm that the teaching community has had to face in recent months.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
               }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p3": {
+            "name": "Course in Conservation of Marine Megafauna",
+            "description": "Conservation of Marine Megafauna will focus on the biology, ecology, and conservation of the largest of all marine animals.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p4": {
+            "name": "Pre-Medicine Concentration in the Biology Degree Program",
+            "description": "The Natural and Applied Science department strives to educate and train a diverse student population in Science, Technology, Engineering, and Mathematics (STEM) discipline to become lifelong learners, problem solvers, and globally and environmentally responsible citizens.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p5": {
+            "name": "Pre-Nursing Concentration in Biology",
+            "description": "Our dynamic, four-year pre-nursing degree prepares students for admission into the nursing school through focused coursework, expert advising, and career-focused programming.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p6": {
+            "name": "Computational Biology and Medicine",
+            "description": "Aquincum Institute of Technology offers foundational courses, like Data Mining and the Structure and Dynamics of Complex Networks.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
             }
           }
         }
@@ -306,9 +689,9 @@
         "course-page-heading": "What is Film and photography?",
         "course-page-content": "Film and photography is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
         "programs": {
-          "p6": {
-            "name": "Film and photography (Extended), BA Hons",
-            "description": "Our accounting and finance degree provides sound knowledge in financial and management accounting. Study in Europe for top career opportunities.",
+          "p1": {
+            "name": "Creative and Commercial Photography in English",
+            "description": "you will receive education with individual attention. One to one support from lecturers is the way to assist students in professional growth.",
             "subtitle": "Full time",
             "courses": [
               {
@@ -324,17 +707,129 @@
             ],
             "WhatWillYouStudy": {
               "Full Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Management Accounting (30 credits)<br/>Financial Accounting (30 credits)<br/>Future Paths<br/>Business and Company Law (30 credits)<br/></p><p>Students are required to choose 30 credits from this list of options.</p><p className=\"pl-40\">Accounting Information Systems (30 credits)<br/> Taxation (30 credits)<br/>Banking: Principles, Practice and Regulation (30 credits)<br/></p>",
-                "Year3": "Students are required to study"
-              },
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
               "Part Time": {
-                "Year1": "<p>Students are required to study the following compulsory modules.</p><p className=\"pl-40\">Introduction to Financial Accounting (30 credits)<br/>Introduction to Management Accounting (30 credits)<br/>Personal and Professional Development 1 (Accounting) (15 credits)<br/> Quantitative Methods (15 credits)<br/>Introduction to Finance and Economics (30 credits)<br/></p>",
-                "Year2": "Students are required to study",
-                "Year3": "Students are required to study"
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p2": {
+            "name": "Cinematography Certificate",
+            "description": "Our Cinematography Certificate will provide a comprehensive introduction to shooting and lighting for film. Guided by experienced filmmaking professionals",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
               }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p3": {
+            "name": "Diploma of Photography and Photo Imaging",
+            "description": "The delivery model is designed around practical hands-on learning in a specialized photographic industry environment over six months of full-time study.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p4": {
+            "name": "Certificate In Film & Photography",
+            "description": "This practical course will give you the skills, knowledge and confidence you need to plan, manage and film video productions in a range of styles and formats.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
+            }
+          },
+          "p5": {
+            "name": "UAS Multispectral Operations",
+            "description": "It is expected that students already have their FAA RPIC certificate prior to attending the course.",
+            "subtitle": "Full time",
+            "courses": [
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              },
+              {
+                "Heading": "What is Accounting and Finance, BA Hons",
+                "Body": "The modules on our accounting and finance degree including..",
+                "Courses": "ACCA: all foundation-level papers\n AIA:papers 1-12 of 16"
+              }
+            ],
+            "WhatWillYouStudy": {
+              "Full Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               },
+              "Part Time": {
+                "Year 1": "<p>Al contrario del pensamiento popular, el texto de Lorem Ipsum no es</p><p className=\"pl-40\">simplemente texto aleatorio. Tiene sus (30 credits)<br/> raices en una pieza cl´sica  (30 credits)<br/>de la literatura del Latin, que data del (15 credits)<br/>  año 45 antes de Cristo, haciendo que este adquiera  (15 credits)<br/>mas de 2000 años de antiguedad. Richard  (30 credits)<br/></p>",
+                "Year 2": "<p>McClintock, un profesor de Latin de la Universidad de Hampden-Sydney.</p><p className=\"pl-40\">en Virginia, encontró una de las palabras (30 credits)<br/> más oscuras de la lengua del latín (30 credits)<br/>Future Paths<br/>seguir leyendo distintos textos  (30 credits)<br/></p><p> del latín, descubrió la fuente indudable. Lorem Ipsum viene de las secciones.</p><p className=\"pl-40\">de Finnibus Bonorum et Malorum  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>",
+                "Year 3": "<p>Hay muchas variaciones de los pasajes de Lorem Ipsum disponibles, pero la mayoría </p><p className=\"pl-40\">sufrió alteraciones en alguna manera, (30 credits)<br/>le agregó humor, o palabras aleatorias que no  (30 credits)<br/>Future Paths<br/>parecen ni un poco creíbles  (30 credits)<br/></p><p> Si va utilizar un pasaje de Lorem Ipsum.</p><p className=\"pl-40\">necesitás estar seguro  (30 credits)<br/>  de el Bien y El Mal (30 credits)<br/>éticas: muy popular durante el Renacimiento. La primera linea del Lorem Ipsum, (30 credits)<br/></p>"
+               }
             }
           }
+          
         }
       }
     }
