@@ -75,7 +75,7 @@ export default class Connection {
         let data = response.data;        
         for(let key in data){
             let app = data[key];
-            if(app.podUrl == podurl) applications.push(app);
+            if(app.podUrl === podurl) applications.push(app);
         }
         return applications;
     }
@@ -100,7 +100,7 @@ export default class Connection {
 
         for(let key in data){
             let app = data[key];
-            if(app.uni_id == uni_id) applications.push(app);
+            if(app.uni_id === uni_id) applications.push(app);
         }
         return applications;
     }
