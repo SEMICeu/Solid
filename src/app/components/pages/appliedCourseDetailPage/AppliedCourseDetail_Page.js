@@ -166,6 +166,7 @@ function ViewApplicationPreview(props) {
                 <th>Subject</th>
                 <th>Program</th>
                 <th>Applied Date</th>
+                <th>Status</th>
                 <th></th>
               </tr>
             </thead>
@@ -177,6 +178,7 @@ function ViewApplicationPreview(props) {
                   <td>{ele.subject}</td>
                   <td>{ele.program}</td>
                   <td>{format_date(ele._createdOn)}</td>
+                  <td className="text-success">in progress</td>
                   <td>
                     <button type="button" className="btn btn-warning pt-3 pr-25 pb-3 pl-25 text-center" onClick={() => { set_show_modal(true); set_selected_application(ele) }}>
                         View Application
