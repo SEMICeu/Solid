@@ -16,7 +16,6 @@ const Course_Page = () => {
       return (<NOT_FOUND />)
 
   const pageDetails = data[uni_id]["subjects"][subject_id];
-  //const courses =  data['uni-id']['subjects'][subject_id]['programs'];
   return (
     <div className="content container">
       <h3>{pageDetails["course-page-heading"]}</h3>

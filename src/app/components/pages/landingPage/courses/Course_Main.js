@@ -1,7 +1,7 @@
 import React from 'react'
 import COURSE_ICON from "./Course_Icon"
 //import { useHistory } from "react-router-dom"
-import accounting from "../../../../../assets/images/subjects/accounting.png"
+
 
 class Course_Main extends React.Component{
    constructor(props){
@@ -17,7 +17,7 @@ class Course_Main extends React.Component{
        return Object.keys(courses).map((key) => {
             return (
                 // <div key={key}>
-                  <COURSE_ICON key={key} handleNavigation={this.handleNavigation.bind(this,key)} title={courses[key].name} banner={accounting} />
+                  <COURSE_ICON key={key} handleNavigation={this.handleNavigation.bind(this,key)} title={courses[key].name} banner={courses[key].banner} />
                 // </div>
             )
         });

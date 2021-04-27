@@ -62,9 +62,6 @@ const Program_Page = () => {
          omnis voluptas assumenda est, omnis dolor repellendus. 
         </p>
         <p className="pl-25">
-        
-         
-          
         aut perferendis doloribus asperiores 
          repellat.
         </p>
