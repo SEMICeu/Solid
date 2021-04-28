@@ -21,19 +21,19 @@
         "heading": "European Green Deal: Commission presents actions to boost organic production",
         "date": "25 March 2021",
         "type": "PRESS RELEASE",
-        "content": "Ludwig-Maximilians-Universität München is a leading research university in Europe."
+        "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Mauris pellentesque pulvinar pellentesque habitant morbi tristique senectus. At volutpat diam ut venenatis tellus in metus vulputate."
       },
       "news-id2": {
         "heading": "European Green Deal: Commission presents actions to boost organic production",
         "date": "25 March 2021",
         "type": "PRESS RELEASE",
-        "content": "Ludwig-Maximilians-Universität München is a leading research university in Europe."
+        "content": "Tellus in hac habitasse platea. Sodales ut etiam sit amet nisl purus. Sed augue lacus viverra vitae congue eu consequat ac felis. Sollicitudin aliquam ultrices sagittis orci a."
       }
     },
     "subjects": {
       "s1": {
         "name": "Accounting",
-        "banner": "accounting",
+        "banner": "Accounting.png",
         "course-page-heading": "What is Accounting?",
         "course-page-content": "Accounting is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
 
@@ -149,7 +149,7 @@
       },
       "s2": {
         "name": "Art and Design",
-        "banner": "accounting",
+        "banner": "ArtAndDesign.png",
         "course-page-heading": "What is Art and Design?",
         "course-page-content": "Art and Design is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
 
@@ -241,7 +241,7 @@
       },
       "s3": {
         "name": "Agriculture Sciences",
-        "banner": "accounting",
+        "banner": "AgricultureScience.png",
         "course-page-heading": "What is Agriculture and Science?",
         "course-page-content": "Agriculture and Science is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
         "programs": {
@@ -389,7 +389,7 @@
       },
       "s4": {
         "name": "Aerospace engineering",
-        "banner": "accounting",
+        "banner": "AerospaceEngineering.png",
         "course-page-heading": "What is Aerospace engineering?",
         "course-page-content": "Aerospace engineering is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
         "programs": {
@@ -509,7 +509,7 @@
       },
       "s5": {
         "name": "Biological Sciences",
-        "banner": "accounting",
+        "banner": "BiologicalSciences.png",
         "course-page-heading": "What is Biological Sciences?",
         "course-page-content": "Biological Sciences is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
         "programs": {
@@ -685,7 +685,7 @@
       },
       "s6": {
         "name": "Film and photography",
-        "banner": "accounting",
+        "banner": "FilmAndPhotography.png",
         "course-page-heading": "What is Film and photography?",
         "course-page-content": "Film and photography is one of the backbones of the modern world, and the backbone of business. Behind every successful company is a skilled accountant – who understands how to use their knowledge of finance, mathematics, statistics, and economics to grow a business.",
         "programs": {

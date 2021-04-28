@@ -8,7 +8,7 @@ class News_Main extends React.Component {
     return Object.keys(news).map((key) => {
         return (
             <div key={key}>
-                <NEWS_ICON title={news[key].heading} subtitle={news[key].type} date={news[key].date}/>
+                <NEWS_ICON title={news[key].heading} subtitle={news[key].type} date={news[key].date} content={news[key].content} />
             </div>
         )
     });
