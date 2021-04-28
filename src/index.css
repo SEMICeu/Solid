@@ -27,7 +27,7 @@
   background-color: #FFE879;
   color: #000;
 }
-.btn-defaut {
+.btn-default {
   background-color: #004494;
   color: #EBEBEB;
 }
@@ -127,6 +127,10 @@ a {
 }
 .text-center {
   text-align: center !important;
+  display: block;
+  margin: 5px auto;
+}
+.centered {
   display: block;
   margin: 5px auto;
 }
@@ -240,7 +244,7 @@ footer a {
   cursor: pointer;
 }
 footer a:hover {
-  text-decoration: none;
+  /* text-decoration: none; */
 }
 footer small {
   color: #BFD0E4;
@@ -343,3 +347,24 @@ footer small {
   border:none
 }
 
+/* REGISTRATION FORM */
+fieldset {
+  border: thin solid #ccc; 
+  border-radius: 4px;
+  padding: 20px;
+  padding-left: 40px;
+  background: #fbfbfb;
+}
+legend {
+ color: #678;
+}
+.form-control {
+  width: 95%;
+}
+label small {
+  color: #678 !important;
+}
+span.req {
+  color:maroon !important;
+  font-size: 112%;
+}

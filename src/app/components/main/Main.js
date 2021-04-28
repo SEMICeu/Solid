@@ -10,6 +10,7 @@ import LMU_Munich_Landing from "../../../assets/images/LMU_Munich_Landing.jpg"
 import APPLIEDCOURSEDETAIL_PAGE from '../pages/appliedCourseDetailPage/AppliedCourseDetail_Page';
 import Admin_Dashboard from '../pages/adminPage/Admin_Dashboard';
 import SHAREFILE_PAGE from '../pages/shareFilesPage/ShareFiles_Page';
+import APPLY_PAGE from '../pages/applyPage/Apply';
 import NOT_FOUND from "../pageHelper/notfound/NOT_FOUND"
 
 const Main = () => {  
@@ -28,6 +29,9 @@ const Main = () => {
                     <Route path="/p/:uni_id/:subject_id/:program_id">
                         <Banner backgroud={program_banner} />
                         <PROGRAM_PAGE />
+                    </Route>
+                    <Route path="/apply">
+                        <APPLY_PAGE />
                     </Route>
                     <Route path="/course_detail">
                         <Banner backgroud={accounting} />

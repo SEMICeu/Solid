@@ -17,6 +17,7 @@ const Banner = ({backgroud}) => {
     
     var con = new Connection();
     var data = con.getData();
+    console.log(con.GUID())
     
     if(!data[uni_id]) return (<></>)
     if(subject_id && !data[uni_id]['subjects'][subject_id]) return (<></>)
