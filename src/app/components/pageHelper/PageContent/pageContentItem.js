@@ -11,4 +11,4 @@ const Page_Content_Item = ({heading, content}) => {
     )
 }
 
-export default News_Icon
+export default Page_Content_Item
