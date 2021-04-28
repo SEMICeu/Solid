@@ -7,7 +7,7 @@ const Course_Tile = (props) => {
                 <span className="title">{props.title}</span>
                 <span className="discription">{props.discription}</span>
                 <span className="subtitle">{props.subtitle}</span>
-                <button type="button" className="btn btn-warning pt-3 pr-25 pb-3 pl-25 right-aligned" onClick={props.handleNavigation}>Apply Now</button>
+                <button type="button" className="btn btn-warning pt-3 pr-25 pb-3 pl-25 right-aligned" onClick={props.handleNavigation}>more information</button>
             </div>
         </div>
     )

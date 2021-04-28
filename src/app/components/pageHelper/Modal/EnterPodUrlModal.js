@@ -1,9 +1,18 @@
 import React, { useState } from "react";
 import { Button, Modal, InputGroup, FormControl } from "react-bootstrap";
 
+function isValidURL(string) {
+  var res = string.match(
+    /(http(s)?:\/\/.)?(www\.)?[-a-zA-Z0-9@:%._\+~#=]{2,256}\.[a-z]{2,6}\b([-a-zA-Z0-9@:%_\+.~#?&//=]*)/g
+  );
+  return res !== null;
+}
+
 const EnterPodUrlModal = (props) => {
   const [inputPodUrl, setinputPodUrl] = useState("");
+  const [b_valid_url, setValidUrl] = useState(true);
   const onSubmit = () => {
+    if(inputPodUrl == "" || !isValidURL(inputPodUrl)){ setValidUrl(false); return;}
     props.onSubmitUrl(inputPodUrl);
     // setinputPodUrl("");
   };
@@ -22,6 +31,10 @@ const EnterPodUrlModal = (props) => {
           <div className="col-md-7 col-sm-12">
             <h4>Apply via inrupt</h4>
             <p className="pr-25">Pease enter your inrupt POD URL to login to your inrupt account. If you want to register with inrupt, please <a href="https://inrupt.net/register" target="_blank">click here</a>. </p>
+            {(!b_valid_url)?
+            <small className="text-danger">Invalid URL, Please enter a valid URL</small>
+            : <></>
+            }
             <InputGroup>
               <FormControl
                 placeholder="please enter your POD URL eg: https://pwc-solid.inrupt.net/"
