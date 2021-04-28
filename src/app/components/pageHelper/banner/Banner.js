@@ -4,7 +4,7 @@ import Connection from '../../../services/Connection';
 import NOT_FOUND from "../notfound/NOT_FOUND";
 import Accounting from "../../../../assets/images/subjects/Accounting.png"
 
-const Banner = ({backgroud}) => {
+const Banner = () => {
 
   const con = new Connection();
   const data = con.getData();
