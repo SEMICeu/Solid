@@ -34,7 +34,7 @@ const LoginModal = (props) => {
               <small>We never store your login information inside our platform</small>
             </Modal.Body>
             <Modal.Footer className="model-no-border">          
-              <Button className="btn-defaut" onClick={props.onSubmit}>
+              <Button className="btn-default" onClick={props.onSubmit}>
                 Log in
               </Button>
               <Button className="btn-warning" onClick={props.onHide}>

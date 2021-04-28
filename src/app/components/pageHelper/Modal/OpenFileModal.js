@@ -272,7 +272,7 @@ const OpenFileModal = (props) => {
 
       <Modal.Footer>
         {!is_loading_modal ? (
-          <Button onClick={onSubmit} className="btn-defaut">
+          <Button onClick={onSubmit} className="btn-default">
             Submit Application
           </Button>
         ) : (
